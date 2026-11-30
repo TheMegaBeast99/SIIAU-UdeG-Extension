@@ -1,0 +1,3454 @@
+[
+  {
+    "Codigo": "I5991",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/1_algebra_lineal_i_0.pdf"
+  },
+  {
+    "Codigo": "I5990",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/1_calculo_dif_e_integral_i.pdf"
+  },
+  {
+    "Codigo": "I5992",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/1_computo_cientifico_i.pdf"
+  },
+  {
+    "Codigo": "I5988",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/1_lab_mecanica.pdf"
+  },
+  {
+    "Codigo": "I5987",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/1taller_mecanica.pdf"
+  },
+  {
+    "Codigo": "I6000",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/2_algebra_lineal_ii.pdf"
+  },
+  {
+    "Codigo": "I5999",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/2_calculo_dif_e_integral_ii.pdf"
+  },
+  {
+    "Codigo": "I5304",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/1_mecanica.pdf"
+  },
+  {
+    "Codigo": "I5989",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/1_metodologia_experimental.pdf"
+  },
+  {
+    "Codigo": "I6001",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/2_clinica_de_habilidades_basicas_0.pdf"
+  },
+  {
+    "Codigo": "I5993",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/2_electromagnetismo.pdf"
+  },
+  {
+    "Codigo": "I5994",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/2_tallerelectromagnetismo.pdf"
+  },
+  {
+    "Codigo": "I5995",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/2_lab_electromagnetismo.pdf"
+  },
+  {
+    "Codigo": "I5996",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/2_lab_ondas_fluidos_y_fisica_mol.pdf"
+  },
+  {
+    "Codigo": "I5997",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/2_taller_ondas_fluidos_y_fisica_molecular.pdf"
+  },
+  {
+    "Codigo": "I5998",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/2_lab_ondas_fluidos_y_fisica_mol_0.pdf"
+  },
+  {
+    "Codigo": "I6002",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/3_fisica_moderna.pdf"
+  },
+  {
+    "Codigo": "I6003",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/3_taller_fisica_moderna.pdf"
+  },
+  {
+    "Codigo": "I6004",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/3_lab_fisica_moderna.pdf"
+  },
+  {
+    "Codigo": "I5803",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/5_quimica_gral.pdf"
+  },
+  {
+    "Codigo": "I6005",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_quimica_general_i.pdf"
+  },
+  {
+    "Codigo": "I6006",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/3_laboratorio_de_electronica_basica.pdf"
+  },
+  {
+    "Codigo": "I6007",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/3_computo_cientifico_ii.pdf"
+  },
+  {
+    "Codigo": "I6008",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/3_teoria_de_la_probabilidad.pdf"
+  },
+  {
+    "Codigo": "I6009",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/3_calculo_avanzado.pdf"
+  },
+  {
+    "Codigo": "I6010",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/3_ecuaciones_diferenciales_ordinarias.pdf"
+  },
+  {
+    "Codigo": "I6011",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/3_seminario_de_investigacion.pdf"
+  },
+  {
+    "Codigo": "I6012",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/4_mecanica_teorica.pdf"
+  },
+  {
+    "Codigo": "I6013",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/4_electrodinamica.pdf"
+  },
+  {
+    "Codigo": "I6014",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/4_variable_compleja.pdf"
+  },
+  {
+    "Codigo": "I6015",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/4_ecuaciones_diferenciales_parciales.pdf"
+  },
+  {
+    "Codigo": "I6016",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/4_laboratorio_de_fisica_i.pdf"
+  },
+  {
+    "Codigo": "I6017",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/4_simulacion_de_procesos_fisicos.pdf"
+  },
+  {
+    "Codigo": "I6018",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/5_termodinamica.pdf"
+  },
+  {
+    "Codigo": "I6019",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/5_optica.pdf"
+  },
+  {
+    "Codigo": "I6020",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/5_fisica_relativista.pdf"
+  },
+  {
+    "Codigo": "I6021",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/7_diseno_y_evaluacion_de_recursos_educativos.pdf"
+  },
+  {
+    "Codigo": "I6022",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/6_historia_y_filosofia_de_la_fisica.pdf"
+  },
+  {
+    "Codigo": "I6023",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/5_metodos_matematicos_de_la_fisica.pdf"
+  },
+  {
+    "Codigo": "I6024",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/5_laboratorio_de_fisica_ii.pdf"
+  },
+  {
+    "Codigo": "I6025",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/5_clinica_de_formacion_fundamental.pdf"
+  },
+  {
+    "Codigo": "I6026",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/6_mecanica_cuantica.pdf"
+  },
+  {
+    "Codigo": "I6027",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/6_fisica_estadistica.pdf"
+  },
+  {
+    "Codigo": "I6028",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/6_mecanica_del_medio_continuo.pdf"
+  },
+  {
+    "Codigo": "I6029",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/6_laboratorio_de_fisica_iii.pdf"
+  },
+  {
+    "Codigo": "I6030",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/4_algebra_multilineal.pdf"
+  },
+  {
+    "Codigo": "I6031",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/6_fisica_de_la_materia_condensada.pdf"
+  },
+  {
+    "Codigo": "I6032",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/clinica_tutorial_i.pdf"
+  },
+  {
+    "Codigo": "I6033",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/clinica_tutorial_ii.pdf"
+  },
+  {
+    "Codigo": "I6034",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/clinica_tutorial_iii.pdf"
+  },
+  {
+    "Codigo": "I6035",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/clinica_tutorial_iv.pdf"
+  },
+  {
+    "Codigo": "I6036",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/clinica_tutorial_v.pdf"
+  },
+  {
+    "Codigo": "I6040",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/6_clinica_de_formacion_especializante_.pdf"
+  },
+  {
+    "Codigo": "I6041",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/6_clinica_de_formacion_inter_o_multidisciplinar.pdf"
+  },
+  {
+    "Codigo": "I6044",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topicos_fisicaestadistica.pdf"
+  },
+  {
+    "Codigo": "I6045",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topicos_relatividad.pdf"
+  },
+  {
+    "Codigo": "I6046",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topicos_fisicacuantica.pdf"
+  },
+  {
+    "Codigo": "I6047",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topicos_fisicaclasica.pdf"
+  },
+  {
+    "Codigo": "I6048",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_campos.pdf"
+  },
+  {
+    "Codigo": "I6049",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_campo_norma.pdf"
+  },
+  {
+    "Codigo": "I6096",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/microsc_electr.pdf"
+  },
+  {
+    "Codigo": "I6097",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/prop_opt_mat.pdf"
+  },
+  {
+    "Codigo": "I6098",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fis_semicond.pdf"
+  },
+  {
+    "Codigo": "I6099",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/cs_mats.pdf"
+  },
+  {
+    "Codigo": "I6100",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fisica_laseres.pdf"
+  },
+  {
+    "Codigo": "I6101",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/holografia.pdf"
+  },
+  {
+    "Codigo": "I6102",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/intr_interacc_fluidos_estruc.pdf"
+  },
+  {
+    "Codigo": "I6103",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fis_part_element.pdf"
+  },
+  {
+    "Codigo": "I6104",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/procesam_senales.pdf"
+  },
+  {
+    "Codigo": "I6105",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/optica_cuantica.pdf"
+  },
+  {
+    "Codigo": "I6106",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/informaccuantica.pdf"
+  },
+  {
+    "Codigo": "I6107",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/computacioncuantica.pdf"
+  },
+  {
+    "Codigo": "I6108",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistdinamclasycaos.pdf"
+  },
+  {
+    "Codigo": "I6109",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/edpprimerordyaplicfisica.pdf"
+  },
+  {
+    "Codigo": "I6110",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/caos_cuantico.pdf"
+  },
+  {
+    "Codigo": "I6111",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/astrof_estelar.pdf"
+  },
+  {
+    "Codigo": "I6112",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/astrof_extragalactica_cosmologia.pdf"
+  },
+  {
+    "Codigo": "I6113",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/observ_terrestres_satelitales.pdf"
+  },
+  {
+    "Codigo": "I6114",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/astronomia.pdf"
+  },
+  {
+    "Codigo": "I6115",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/intr_fis_atmosfera.pdf"
+  },
+  {
+    "Codigo": "I6116",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/climat_aplicada.pdf"
+  },
+  {
+    "Codigo": "I6117",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/intr_fis_educativa.pdf"
+  },
+  {
+    "Codigo": "I6118",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/dinam_fluidos_geofisicos.pdf"
+  },
+  {
+    "Codigo": "I6119",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/intr_oceano_fisica.pdf"
+  },
+  {
+    "Codigo": "I6120",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/intr_proc_anal_datos_geofisicos.pdf"
+  },
+  {
+    "Codigo": "I6043",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/intr_espectrosc_ops.pdf"
+  },
+  {
+    "Codigo": "IB056",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib056_-_algebra_lineal_8.pdf"
+  },
+  {
+    "Codigo": "IB057",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib057_-metodosnumericos_7.pdf"
+  },
+  {
+    "Codigo": "IB058",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib058_-calculo_diferencial_e_integral_7.pdf"
+  },
+  {
+    "Codigo": "IB059",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib059_-calculovectorialtensorial_5.pdf"
+  },
+  {
+    "Codigo": "IB060",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib060_-computo_cientifico_i_2.pdf"
+  },
+  {
+    "Codigo": "IB061",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib061_-diseno_experimental_6.pdf"
+  },
+  {
+    "Codigo": "IB062",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib062_-ecuaciones_diferenciales_1.pdf"
+  },
+  {
+    "Codigo": "IB064",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib064_-lab_electromagnetismo_1.pdf"
+  },
+  {
+    "Codigo": "IB065",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib065_-laboratorio_de_quimica_general_0.pdf"
+  },
+  {
+    "Codigo": "IB066",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib066_-mecanica.pdf"
+  },
+  {
+    "Codigo": "IB067",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib067_-probabilidad_y_estadistica_1.pdf"
+  },
+  {
+    "Codigo": "IB068",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib068_-quimica_general.pdf"
+  },
+  {
+    "Codigo": "IB069",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib069_-quimica_inorganica.pdf"
+  },
+  {
+    "Codigo": "IB070",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib070_-taller_mecanica.pdf"
+  },
+  {
+    "Codigo": "IB071",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib071_-quimica_organica.pdf"
+  },
+  {
+    "Codigo": "IB072",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib072_-variablecompleja.pdf"
+  },
+  {
+    "Codigo": "IB063",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib063_-electromagnetismo.pdf"
+  },
+  {
+    "Codigo": "IB073",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib073_-caracterizacion_de_materiales_i_0.pdf"
+  },
+  {
+    "Codigo": "IB074",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib074_-caracterizacion_de_materiales_ii.pdf"
+  },
+  {
+    "Codigo": "IB075",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib075_-ciencia_de_materiales_i.pdf"
+  },
+  {
+    "Codigo": "IB076",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib076_-ciencia_de_materiales_ii_0.pdf"
+  },
+  {
+    "Codigo": "IB077",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib077_-deterioro_y_desempeno_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IB078",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib078_-estructura_cristalina.pdf"
+  },
+  {
+    "Codigo": "IB079",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib079_-estructura_electronica_en_los_materiales.pdf"
+  },
+  {
+    "Codigo": "IB080",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib080_-higiene_y_seguridad.pdf"
+  },
+  {
+    "Codigo": "IB081",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib081_-laboratorio_de_caracterizacion_de_materiales_i.pdf"
+  },
+  {
+    "Codigo": "IB082",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib082_-laboratorio_de_caracterizacion_de_materiales_ii.pdf"
+  },
+  {
+    "Codigo": "IB083",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib083_-laboratorio_de_ensaye_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IB084",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib084_-laboratorio_de_procesamiento_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IB085",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib085_-laboratorio_de_sintesis_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IB086",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib086_-procesamiento_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IB087",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib087_-propiedades_de_los_materiales.pdf"
+  },
+  {
+    "Codigo": "IB088",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib088_-propiedades_de_los_materiales_ii_0.pdf"
+  },
+  {
+    "Codigo": "IB089",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib089_-propiedades_de_los_materiales_iii.pdf"
+  },
+  {
+    "Codigo": "IB090",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib090_-sintesis_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IB094",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib094_-termodinamica_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IB095",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib095_-tutoria_de_ciencia_de_materiales_i.pdf"
+  },
+  {
+    "Codigo": "IB096",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib096_-tutoria_de_ciencia_de_materiales_ii.pdf"
+  },
+  {
+    "Codigo": "IB097",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib097_-tutoria_de_ciencia_de_materiales_iii.pdf"
+  },
+  {
+    "Codigo": "IB098",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib098_-_admonrecursoshumanos.pdf"
+  },
+  {
+    "Codigo": "IB099",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib099_-calidad_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IB100",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib100_-biomateriales.pdf"
+  },
+  {
+    "Codigo": "IB104",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib104_-materiales_polimericos.pdf"
+  },
+  {
+    "Codigo": "IB109",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib109_-metrologia_optica_para_la_caracterizacion_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IB110",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib110_-procesamiento_de_materiales_con_laser.pdf"
+  },
+  {
+    "Codigo": "IB111",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib111_-topicos_de_microscopia_electronica.pdf"
+  },
+  {
+    "Codigo": "IB112",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ib112_-reciclado_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IBI02",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ibi02_-dispositivos_semiconductores.pdf"
+  },
+  {
+    "Codigo": "I5897",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/estadistica_y_procesos.pdf"
+  },
+  {
+    "Codigo": "I5893",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/metodos_matematicos_i.pdf"
+  },
+  {
+    "Codigo": "I5894",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_metodos_matematicos_i.pdf"
+  },
+  {
+    "Codigo": "I5895",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/metodos_matematicos_ii.pdf"
+  },
+  {
+    "Codigo": "I5896",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_metodos_matematicos_ii.pdf"
+  },
+  {
+    "Codigo": "I7020",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/metodos_matematicos_iii.pdf"
+  },
+  {
+    "Codigo": "I7021",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_metodosmatematicos_iii.pdf"
+  },
+  {
+    "Codigo": "I5882",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programacion_0.pdf"
+  },
+  {
+    "Codigo": "I5883",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_solucion_de_problemas_de_programacion_0.pdf"
+  },
+  {
+    "Codigo": "I7266",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programacion_de_sistemas_embebidos.pdf"
+  },
+  {
+    "Codigo": "I7267",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_programacion_de_sistemas_embebidos.pdf"
+  },
+  {
+    "Codigo": "I7587",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/circuitos_electricos_2.pdf"
+  },
+  {
+    "Codigo": "I7588",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_del_movimiento.pdf"
+  },
+  {
+    "Codigo": "I7589",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7589_seminario_de_solucion_de_problemas_de_analisis_del_movimiento.pdf"
+  },
+  {
+    "Codigo": "I7590",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/anatomia_mecanica_1.pdf"
+  },
+  {
+    "Codigo": "I7591",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_anatomia_mecanica_i.pdf"
+  },
+  {
+    "Codigo": "I7592",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/anatomia_mecanica_2.pdf"
+  },
+  {
+    "Codigo": "I7594",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/biomateriales_1.pdf"
+  },
+  {
+    "Codigo": "I7595",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/biosensores_y_transductores.pdf"
+  },
+  {
+    "Codigo": "I7596",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/electrofisiologia_molecular_1.pdf"
+  },
+  {
+    "Codigo": "I7597",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/electrofisiologia_molecular_2.pdf"
+  },
+  {
+    "Codigo": "I7601",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/imagenologia_medica.pdf"
+  },
+  {
+    "Codigo": "I7602",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/instalaciones_y_seguridad_radiologica.pdf"
+  },
+  {
+    "Codigo": "I7603",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/instrumentacion_e_instalacion_hospitalaria.pdf"
+  },
+  {
+    "Codigo": "I7604",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/instrumentacion_e_instalacion_quirurgica.pdf"
+  },
+  {
+    "Codigo": "I7605",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/instrumentacion_diagnostica_y_terapeutica.pdf"
+  },
+  {
+    "Codigo": "I7606",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/instrumentacion_y_tecnicas_de_rehabilitaciona.pdf"
+  },
+  {
+    "Codigo": "I7607",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/acondicionamiento_de_biosenales_y_bioimagenes.pdf"
+  },
+  {
+    "Codigo": "I7608",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/procesamiento_de_biosenales.pdf"
+  },
+  {
+    "Codigo": "I7609",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/procesamiento_de_bioimagenes.pdf"
+  },
+  {
+    "Codigo": "IC577",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/algebra_lineal_i.pdf"
+  },
+  {
+    "Codigo": "IC578",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/calculo_diferencial_e_integral_5.pdf"
+  },
+  {
+    "Codigo": "IC582",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/dinamica_0.pdf"
+  },
+  {
+    "Codigo": "IC580",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/diseno_asistido_por_computadora.pdf"
+  },
+  {
+    "Codigo": "IC581",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/estatica.pdf"
+  },
+  {
+    "Codigo": "IC579",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/etica_profesional_3.pdf"
+  },
+  {
+    "Codigo": "IC572",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/probabilidad_y_estadistica_3.pdf"
+  },
+  {
+    "Codigo": "IC574",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_formacion_integral_iv.pdf"
+  },
+  {
+    "Codigo": "IC573",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_formacion_integral_i.pdf"
+  },
+  {
+    "Codigo": "IC576",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_emprendimiento.pdf"
+  },
+  {
+    "Codigo": "IC575",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_formacion_integral_v.pdf"
+  },
+  {
+    "Codigo": "IC571",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_redaccion_tecnica_1.pdf"
+  },
+  {
+    "Codigo": "MT101",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/precalculo_2.pdf"
+  },
+  {
+    "Codigo": "CB221",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ingenieria_de_costos_0.pdf"
+  },
+  {
+    "Codigo": "IT211",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/geologia_0.pdf"
+  },
+  {
+    "Codigo": "IC605",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/administracion_de_obras_civiles.pdf"
+  },
+  {
+    "Codigo": "IC611",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_estructural_i.pdf"
+  },
+  {
+    "Codigo": "IC612",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_estructural_ii.pdf"
+  },
+  {
+    "Codigo": "IC584",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_numerico_1.pdf"
+  },
+  {
+    "Codigo": "IC586",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/calculo_avanzado.pdf"
+  },
+  {
+    "Codigo": "IC590",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/conocimiento_de_materiales.pdf"
+  },
+  {
+    "Codigo": "IC608",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/construccion_i.pdf"
+  },
+  {
+    "Codigo": "IC613",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/construccion_ii.pdf"
+  },
+  {
+    "Codigo": "IC585",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ecuaciones_diferenciales_ordinarias_0.pdf"
+  },
+  {
+    "Codigo": "IC591",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/electromagnetismo_2.pdf"
+  },
+  {
+    "Codigo": "IC600",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fenomenos_termicos.pdf"
+  },
+  {
+    "Codigo": "IC603",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/herramientas_del_emprendedor.pdf"
+  },
+  {
+    "Codigo": "IC597",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/hidraulica_i.pdf"
+  },
+  {
+    "Codigo": "IC609",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/hidraulica_ii.pdf"
+  },
+  {
+    "Codigo": "IC602",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/hidrologia.pdf"
+  },
+  {
+    "Codigo": "IC604",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/impacto_ambiental_1.pdf"
+  },
+  {
+    "Codigo": "IC606",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/introduccion_a_las_instalaciones_electricas.pdf"
+  },
+  {
+    "Codigo": "IC615",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_concreto_.pdf"
+  },
+  {
+    "Codigo": "IC598",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_hidraulica_i.pdf"
+  },
+  {
+    "Codigo": "IC610",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_hidraulica_ii.pdf"
+  },
+  {
+    "Codigo": "IC592",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_suelos_i.pdf"
+  },
+  {
+    "Codigo": "IC595",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_suelos_ii.pdf"
+  },
+  {
+    "Codigo": "IC594",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_de_solidos_i.pdf"
+  },
+  {
+    "Codigo": "IC599",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_de_solidos_ii.pdf"
+  },
+  {
+    "Codigo": "IC593",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_de_suelos_i.pdf"
+  },
+  {
+    "Codigo": "IC596",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_de_suelos_ii.pdf"
+  },
+  {
+    "Codigo": "IC614",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/planeacion_y_programacion_de_obra_civil.pdf"
+  },
+  {
+    "Codigo": "IC588",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/practicas_de_topografia.pdf"
+  },
+  {
+    "Codigo": "IC589",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programacion_aplicada_a_la_ingenieria_civil.pdf"
+  },
+  {
+    "Codigo": "IC601",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_en_la_ingenieria_civil.pdf"
+  },
+  {
+    "Codigo": "IC583",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_induccion_para_ingenieros_civiles.pdf"
+  },
+  {
+    "Codigo": "IC587",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topografia.pdf"
+  },
+  {
+    "Codigo": "IC621",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_estructural_iii.pdf"
+  },
+  {
+    "Codigo": "IC625",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/carreteras.pdf"
+  },
+  {
+    "Codigo": "IC626",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/cimentaciones.pdf"
+  },
+  {
+    "Codigo": "IC620",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/construccion_iii.pdf"
+  },
+  {
+    "Codigo": "IC627",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/diseno_de_estructuras_de_acero_i.pdf"
+  },
+  {
+    "Codigo": "IC624",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/diseno_de_estructuras_de_concreto_i.pdf"
+  },
+  {
+    "Codigo": "IC616",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/hidraulica_iii.pdf"
+  },
+  {
+    "Codigo": "IC631",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ingenieria_de_transito_0.pdf"
+  },
+  {
+    "Codigo": "IC630",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ingenieria_sismica.pdf"
+  },
+  {
+    "Codigo": "IC617",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_hidraulica_iii.pdf"
+  },
+  {
+    "Codigo": "IC619",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_pavimentos.pdf"
+  },
+  {
+    "Codigo": "IC623",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/obras_hidraulicas.pdf"
+  },
+  {
+    "Codigo": "IC618",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/pavimentos.pdf"
+  },
+  {
+    "Codigo": "IC622",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/planeacion_de_sistemas.pdf"
+  },
+  {
+    "Codigo": "IC635",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/proyecto_modular_de_diseno_de_obra_civil.pdf"
+  },
+  {
+    "Codigo": "IC636",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/proyecto_modular_de_planeacion_construccion_y_administracion_de_obra_civil.pdf"
+  },
+  {
+    "Codigo": "IC633",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_diseno_de_obras_civiles.pdf"
+  },
+  {
+    "Codigo": "IC634",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_planeacion_construccion_y_administracion_de_obra_civil.pdf"
+  },
+  {
+    "Codigo": "IC628",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_agua_potable.pdf"
+  },
+  {
+    "Codigo": "IC629",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_alcantarillado_sanitario.pdf"
+  },
+  {
+    "Codigo": "IC632",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_transporte.pdf"
+  },
+  {
+    "Codigo": "IC642",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/diseno_de_estructuras_de_acero_ii.pdf"
+  },
+  {
+    "Codigo": "IC638",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/residencia_y_supervision_de_estructuras_0.pdf"
+  },
+  {
+    "Codigo": "IC640",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/dinamica_estructural.pdf"
+  },
+  {
+    "Codigo": "IC641",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_avanzada.pdf"
+  },
+  {
+    "Codigo": "IIC643",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/diseno_de_estructuras_de_concreto_ii.pdf"
+  },
+  {
+    "Codigo": "IC651",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/residencia_de_obras_urbanas.pdf"
+  },
+  {
+    "Codigo": "IC652",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/avaluos.pdf"
+  },
+  {
+    "Codigo": "IC653",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/residencia_y_supervision_de_estructuras.pdf"
+  },
+  {
+    "Codigo": "IC654",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/conservacion_y_mantenimiento_de_vias_de_comunicacion.pdf"
+  },
+  {
+    "Codigo": "IC655",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/generos_arquitectonicos.pdf"
+  },
+  {
+    "Codigo": "IC656",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/geofisica_aplicada_a_la_ingenieria_civil.pdf"
+  },
+  {
+    "Codigo": "IC657",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/estabilizaciones_geotecnicas.pdf"
+  },
+  {
+    "Codigo": "IC658",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/cimentaciones_profundas.pdf"
+  },
+  {
+    "Codigo": "IC659",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/geologia_aplicada.pdf"
+  },
+  {
+    "Codigo": "IC660",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_computo_de_geotecnia.pdf"
+  },
+  {
+    "Codigo": "IC661",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_de_rocas.pdf"
+  },
+  {
+    "Codigo": "IC662",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/perforacion_de_pozos_profundos.pdf"
+  },
+  {
+    "Codigo": "IC663",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/presas.pdf"
+  },
+  {
+    "Codigo": "IC664",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/modelos_hidraulicos.pdf"
+  },
+  {
+    "Codigo": "IC665",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/hidraulica_maritima.pdf"
+  },
+  {
+    "Codigo": "IC666",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/hidraulica_fluvial.pdf"
+  },
+  {
+    "Codigo": "IC667",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/instalaciones_hidrahulicas_y_sanitarias.pdf"
+  },
+  {
+    "Codigo": "IC644",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_computo_de_sistemas_de_transporte.pdf"
+  },
+  {
+    "Codigo": "IC645",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/conservacion_y_mantenimiento_de_vias_de_comunicacion_1.pdf"
+  },
+  {
+    "Codigo": "IC646",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ferrocarriles.pdf"
+  },
+  {
+    "Codigo": "IC648",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/puentes.pdf"
+  },
+  {
+    "Codigo": "IC649",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/conservacion_y_mantenimiento_de_vias_de_comunicacion_0.pdf"
+  },
+  {
+    "Codigo": "IC647",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/aeropuertos.pdf"
+  },
+  {
+    "Codigo": "I3277",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3277_calculo_i_programa_ampliado_v2.pdf"
+  },
+  {
+    "Codigo": "I3278",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3278_quimica_inorganica.pdf"
+  },
+  {
+    "Codigo": "IF108",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/if108programa_probabilidad_y_estadistica.pdf"
+  },
+  {
+    "Codigo": "I3280",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3280_seminario_comunicacion_e_intr_plan_de_estudios.pdf"
+  },
+  {
+    "Codigo": "I3281",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3281_calculo_ii_programa_ampliado.pdf"
+  },
+  {
+    "Codigo": "I3282",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3282_quimica_organica.pdf"
+  },
+  {
+    "Codigo": "I3279",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programa_ampliado_fisica1_.pdf"
+  },
+  {
+    "Codigo": "I3284",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3284_ecuaciones_diferenciales.programa_ampliado_edo_2.pdf"
+  },
+  {
+    "Codigo": "I3285",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3285_fisicoquimica.pdf"
+  },
+  {
+    "Codigo": "I3283",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programa_ampliado_fisica_2.pdf"
+  },
+  {
+    "Codigo": "I3286",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3286analisisnumericoyprogramacion.pdf"
+  },
+  {
+    "Codigo": "H0195",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5881_termodinamica.pdf"
+  },
+  {
+    "Codigo": "I3287",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3287_introduccion_a_la_microbiologia.pdf"
+  },
+  {
+    "Codigo": "I3288",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/introduccion_a_la_ciencia_de_los_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3289",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3289_introduccion_a_la_biotecnologia.pdf"
+  },
+  {
+    "Codigo": "I3293",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3293_toxicologia_de_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3290",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3290_introduccion_a_la_bioquimica.pdf"
+  },
+  {
+    "Codigo": "PT129",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/pt_1269_microbiologia_de_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3291",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3291_balances_de_materia_y_energia.pdf"
+  },
+  {
+    "Codigo": "I3292",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3292_bioquimica_de_alimentos_0.pdf"
+  },
+  {
+    "Codigo": "I3294",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_de_alimentos_liab.pdf"
+  },
+  {
+    "Codigo": "I3295",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3292_cinetica_quimica_y_quimca_coloidal.pdf"
+  },
+  {
+    "Codigo": "I3296",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3296_mecanica_de_fluidos.pdf"
+  },
+  {
+    "Codigo": "I3297",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3297_inocuidad.pdf"
+  },
+  {
+    "Codigo": "I3298",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3298_analisis_microbiologicos.pdf"
+  },
+  {
+    "Codigo": "I3299",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sist._de_calidad_e_inocuidad_modelo_programa_ampliado.pdf"
+  },
+  {
+    "Codigo": "I3300",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3300_transferencia_de_calor_y_masa.pdf"
+  },
+  {
+    "Codigo": "I3301",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3301fisicoquimica_de_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3302",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3302_conservacion_de_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3303",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3303_ingenieria_de_costos_lina.pdf"
+  },
+  {
+    "Codigo": "I3304",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3304_metodos_modernos_de_analisis_quimico.pdf"
+  },
+  {
+    "Codigo": "I3305",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3305_operaciones_unitarias_de_los_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3315",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3315_etica_y_bioseguridad.pdf"
+  },
+  {
+    "Codigo": "I3307",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3307_ingenieria_de_sistemas_biotecnologicos.pdf"
+  },
+  {
+    "Codigo": "I3308",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3308_biotecnologia_para_los_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3310",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3310_seminario_de_creatividad_e_innovacion.pdf"
+  },
+  {
+    "Codigo": "I3311",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3311_administracion_de_recursos_humanos_lina.pdf"
+  },
+  {
+    "Codigo": "I3312",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3312_nutricion_y_sociedad.pdf"
+  },
+  {
+    "Codigo": "I3314",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3314_seminario_de_titulacion.pdf"
+  },
+  {
+    "Codigo": "I3309",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3309_automatizacion_y_optimizacion_de_procesos.pdf"
+  },
+  {
+    "Codigo": "I3313",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3313_sustentabilidad.pdf"
+  },
+  {
+    "Codigo": "I3306",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3306_ingenieria_y_diseno_de_procesos.pdf"
+  },
+  {
+    "Codigo": "I3317",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3317_tecnologia_procesos_lacteos_y_carnicos.pdf"
+  },
+  {
+    "Codigo": "I3318",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3318_tecnologia_procesos_cereales.pdf"
+  },
+  {
+    "Codigo": "I3319",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3319_tecnologia_procesos_bebidas_y_confiteria.pdf"
+  },
+  {
+    "Codigo": "I3320",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3320_tecnologia_procesos_frutas_y_vegetales.pdf"
+  },
+  {
+    "Codigo": "I3321",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3321_agronegocios_lina.pdf"
+  },
+  {
+    "Codigo": "I3322",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3322_contabilidad_lina.pdf"
+  },
+  {
+    "Codigo": "I3323",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3323_finanzas_lina.pdf"
+  },
+  {
+    "Codigo": "I3324",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3324_teoria_de_decisiones_lina.pdf"
+  },
+  {
+    "Codigo": "I3325",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3325_comercio_exterior_lina.pdf"
+  },
+  {
+    "Codigo": "I3326",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3326_diseno_asistido_por_computadora.pdf"
+  },
+  {
+    "Codigo": "I3327",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3327_liderazgo_y_emprendurismo_lina.pdf"
+  },
+  {
+    "Codigo": "I3328",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3328_normatividad_de_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3329",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3329_nuevas_biotecnologias.pdf"
+  },
+  {
+    "Codigo": "I3330",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3330_manejo_de_residuos.pdf"
+  },
+  {
+    "Codigo": "I3331",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3332_biocombustibles.pdf"
+  },
+  {
+    "Codigo": "I3332",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3333_temas_selectos_de_bioingenierias.pdf"
+  },
+  {
+    "Codigo": "I3333",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3331_alimentos_funcionales.pdf"
+  },
+  {
+    "Codigo": "I3334",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3334_tecnologia_bebidas_alcoholicas_1.pdf"
+  },
+  {
+    "Codigo": "I3335",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3335_nuevas_tecnologias_para_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3336",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3336_enzimologia_de_alimentos.pdf"
+  },
+  {
+    "Codigo": "I3337",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3337_biologia_molecular.pdf"
+  },
+  {
+    "Codigo": "I2217",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i2217_genetica_programa.pdf"
+  },
+  {
+    "Codigo": "I3338",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i3338_alimentos_transgenicos.pdf"
+  },
+  {
+    "Codigo": "I7022",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inco-i5892-matematica-discreta.pdf"
+  },
+  {
+    "Codigo": "I5915",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5915_teoria_de_la_computacion_0.pdf"
+  },
+  {
+    "Codigo": "I5884",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5884_algoritmia_2.pdf"
+  },
+  {
+    "Codigo": "I5885",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5885_seminario_de_solucion_de_problemas_de_algoritmia_0.pdf"
+  },
+  {
+    "Codigo": "I5886",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5886_estucturas_de_datos_i.pdf"
+  },
+  {
+    "Codigo": "I5887",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5887_seminario_de_sol_de_prob_estucturas_de_datos_i.pdf"
+  },
+  {
+    "Codigo": "I5888",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5888_estructuras_de_datos_ii_0.pdf"
+  },
+  {
+    "Codigo": "I5889",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5889_seminario_de_sol_de_prob_estucturas_de_datos_ii.pdf"
+  },
+  {
+    "Codigo": "I5890",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5890_bases_de_datos_0.pdf"
+  },
+  {
+    "Codigo": "I5891",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5891_seminariobasesdatos_0.pdf"
+  },
+  {
+    "Codigo": "I5909",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5909_programacion_para_internet.pdf"
+  },
+  {
+    "Codigo": "I5898",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5898_ingenieria_de_software_i_0.pdf"
+  },
+  {
+    "Codigo": "I5899",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5899_seminario_de_ingenieria_de_software_i.pdf"
+  },
+  {
+    "Codigo": "I5892",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7022_fundamentos_filosoficos_de_la_computacion_0.pdf"
+  },
+  {
+    "Codigo": "I7023",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7023_arquitectura_de_computadoras.pdf"
+  },
+  {
+    "Codigo": "I7024",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7023_arquitectura_de_computadoras_0.pdf"
+  },
+  {
+    "Codigo": "I7025",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7025_traductores_de_lenguaje_i_0.pdf"
+  },
+  {
+    "Codigo": "I7026",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7026_seminario_de_solucion_de_problemas_de_traductores_de_lenguaje_i_0.pdf"
+  },
+  {
+    "Codigo": "I7027",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7027_traductores_de_lenguaje_ii_0.pdf"
+  },
+  {
+    "Codigo": "I7028",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7828_seminario_traductores_de_lenguaje_ii.pdf"
+  },
+  {
+    "Codigo": "I7029",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7029_sistemas_operativos.pdf"
+  },
+  {
+    "Codigo": "I7030",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7030_seminario_sistemas_operativos_0.pdf"
+  },
+  {
+    "Codigo": "I7031",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7031_redes_de_computadoras_y_protocolos_de_comunicacion.pdf"
+  },
+  {
+    "Codigo": "I7032",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7032_seminario_de_solucion_de_problemas_de_redes_de_computadoras_y_protocolos_de_comunicacion-extenso.pdf"
+  },
+  {
+    "Codigo": "I7033",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7033_programa_sistemas_operativos_de_red.pdf"
+  },
+  {
+    "Codigo": "I7034",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7034_programaseminariosistemasoperativosdered_0.pdf"
+  },
+  {
+    "Codigo": "I7035",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7035_programasistemasconcurrentesydistribuidos.pdf"
+  },
+  {
+    "Codigo": "I7036",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7036_computaciontoleranteafallas_0.pdf"
+  },
+  {
+    "Codigo": "I7037",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7037_seguridad.pdf"
+  },
+  {
+    "Codigo": "I7038",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7038_inteligenciaartificial_i_0.pdf"
+  },
+  {
+    "Codigo": "I7039",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7039_seminario_de_solucion_de_problemas_de_inteligencia_artificial_i_0.pdf"
+  },
+  {
+    "Codigo": "I7040",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7040_inteligencia_artificial_ii_0_0.pdf"
+  },
+  {
+    "Codigo": "I7041",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7041_seminario_de_solucion_de_problemas_de_inteligencia_artificial_ii_0.pdf"
+  },
+  {
+    "Codigo": "I7042",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7042_simulacion_por_computadora_0.pdf"
+  },
+  {
+    "Codigo": "I7274",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7274-materia-automatizacion-catedra.pdf"
+  },
+  {
+    "Codigo": "I7292",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7292-sistemas-de-medicion.pdf"
+  },
+  {
+    "Codigo": "I7275",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7275-seminario-automatizacion.pdf"
+  },
+  {
+    "Codigo": "I7269",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/cye-i72691.pdf"
+  },
+  {
+    "Codigo": "I7268",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7268-prog-sistemas-reconfigurables.pdf"
+  },
+  {
+    "Codigo": "I7280",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7280-circuitos-digitales.pdf"
+  },
+  {
+    "Codigo": "I7281",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7281-seminario-circuitos-digitales.pdf"
+  },
+  {
+    "Codigo": "I7283",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7283-diseno-de-tarjetas-de-evaluacion.pdf"
+  },
+  {
+    "Codigo": "I7272",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7272-sensores-y-acondicionamiento-de-senales.pdf"
+  },
+  {
+    "Codigo": "I7273",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7273-seminario-sensores.pdf"
+  },
+  {
+    "Codigo": "I7270",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/cye-i7270.pdf"
+  },
+  {
+    "Codigo": "I7278",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/cye-i7278.pdf"
+  },
+  {
+    "Codigo": "I7265",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7265-procesamiento-digital-de-senales.pdf"
+  },
+  {
+    "Codigo": "I7271",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7271-seminario-de-redes-para-circuitos-electronicos.pdf"
+  },
+  {
+    "Codigo": "I7277",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7277-circuitos-analogicos-i.pdf"
+  },
+  {
+    "Codigo": "I7293",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7293-teoria-electromagnetica.pdf"
+  },
+  {
+    "Codigo": "I7279",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/circuitos-analogicos-ii.pdf"
+  },
+  {
+    "Codigo": "I7294",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7294-verificacion-de-circuitos-digitales.pdf"
+  },
+  {
+    "Codigo": "I7290",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7290-seminario-de-solucion-de-problemas-de-sistemas-de-comunicaciones-1.pdf"
+  },
+  {
+    "Codigo": "I7282",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-circuitos-electronicos-para-comunicaciones.pdf"
+  },
+  {
+    "Codigo": "I7287",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7287-instrumentacion.pdf"
+  },
+  {
+    "Codigo": "I7288",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7288-protocolos-de-comunicaciones.pdf"
+  },
+  {
+    "Codigo": "I7289",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7289-sistemas-de-comunicaciones-i.pdf"
+  },
+  {
+    "Codigo": "I7262",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7262-diseno-de-interfaces.pdf"
+  },
+  {
+    "Codigo": "I7263",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7263.electronica-de-potencia.pdf"
+  },
+  {
+    "Codigo": "I7284",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7284-diseno-de-transceptores.pdf"
+  },
+  {
+    "Codigo": "I7285",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7285-ingenieria-de-control.pdf"
+  },
+  {
+    "Codigo": "I7286",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7286-seminario-control.pdf"
+  },
+  {
+    "Codigo": "I7291",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ince-i7291-sistema-de-comunicaciones-ii.pdf"
+  },
+  {
+    "Codigo": "IC673",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/algebra_0.pdf"
+  },
+  {
+    "Codigo": "IC681",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/calculo_diferencial_e_integral_4.pdf"
+  },
+  {
+    "Codigo": "IC682",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ecuaciones_diferenciales_4.pdf"
+  },
+  {
+    "Codigo": "IC680",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/geometria_analitica_tridimensional.pdf"
+  },
+  {
+    "Codigo": "IC674",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/geometria_euclidiana.pdf"
+  },
+  {
+    "Codigo": "IC677",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/geometria_proyectiva.pdf"
+  },
+  {
+    "Codigo": "IC675",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_0.pdf"
+  },
+  {
+    "Codigo": "IC671",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/optica_y_electromagnetismo.pdf"
+  },
+  {
+    "Codigo": "IC676",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_de_los_suelos.pdf"
+  },
+  {
+    "Codigo": "IC685",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_emprendedores.pdf"
+  },
+  {
+    "Codigo": "IC678",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_expresion_oral_1.pdf"
+  },
+  {
+    "Codigo": "IC684",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_formacion_integral_.pdf"
+  },
+  {
+    "Codigo": "IC672",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_optica_geometrica.pdf"
+  },
+  {
+    "Codigo": "IT368",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topografia_legal.pdf"
+  },
+  {
+    "Codigo": "IC687",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_de_costos_y_presupuestos.pdf"
+  },
+  {
+    "Codigo": "IC699",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/cartografia_0.pdf"
+  },
+  {
+    "Codigo": "IC694",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ecologia_del_paisaje.pdf"
+  },
+  {
+    "Codigo": "IC700",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fotogrametria_i.pdf"
+  },
+  {
+    "Codigo": "IC703",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/geodesia.pdf"
+  },
+  {
+    "Codigo": "IC692",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/geotecnia.pdf"
+  },
+  {
+    "Codigo": "IC688",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/impacto_ambiental_0.pdf"
+  },
+  {
+    "Codigo": "IC704",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/percepcion_remota_i.pdf"
+  },
+  {
+    "Codigo": "IC696",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/practicas_de_topografia_i.pdf"
+  },
+  {
+    "Codigo": "IC698",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/practicas_de_topografia_ii.pdf"
+  },
+  {
+    "Codigo": "IC690",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/prevencion_por_riesgos_ambientales.pdf"
+  },
+  {
+    "Codigo": "IC686",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programacion_aplicada_0.pdf"
+  },
+  {
+    "Codigo": "IC689",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/rec_y_necesidades_de_mex.pdf"
+  },
+  {
+    "Codigo": "IC693",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_induccion_para_topografos.pdf"
+  },
+  {
+    "Codigo": "IC701",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_posicionamiento_global.pdf"
+  },
+  {
+    "Codigo": "IC702",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_inf_geog_1.pdf"
+  },
+  {
+    "Codigo": "IC691",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_de_los_errores.pdf"
+  },
+  {
+    "Codigo": "IC695",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topografia_i.pdf"
+  },
+  {
+    "Codigo": "IC697",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topografia_ii.pdf"
+  },
+  {
+    "Codigo": "IC714",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/astronomia_de_posicion.pdf"
+  },
+  {
+    "Codigo": "IC709",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fotogrametria_ii.pdf"
+  },
+  {
+    "Codigo": "IC705",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/hidrografia.pdf"
+  },
+  {
+    "Codigo": "IC713",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ingenieria_de_transito.pdf"
+  },
+  {
+    "Codigo": "IC719",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/localizacion_y_trazo_de_vias.pdf"
+  },
+  {
+    "Codigo": "IC721",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/percepcion_remota_ii.pdf"
+  },
+  {
+    "Codigo": "IC720",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/practicas_de_localizacion_y_trazo_de_vias.pdf"
+  },
+  {
+    "Codigo": "IC717",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/practca_de_topografia_subterranea.pdf"
+  },
+  {
+    "Codigo": "IC715",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/practicas_de_astronomia_de_posicion.pdf"
+  },
+  {
+    "Codigo": "IC708",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/practicas_de_topografia_iii.pdf"
+  },
+  {
+    "Codigo": "IC711",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/practicas_de_urbanizacion.pdf"
+  },
+  {
+    "Codigo": "IC712",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/presas_y_obras_de_irrigacion.pdf"
+  },
+  {
+    "Codigo": "IC726",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/proyecto_de_geomatica.pdf"
+  },
+  {
+    "Codigo": "IC727",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/proyecto_de_replanteo.pdf"
+  },
+  {
+    "Codigo": "IC723",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_geomatica_0.pdf"
+  },
+  {
+    "Codigo": "IC724",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_replanteo_de_obras_de_ingenieria.pdf"
+  },
+  {
+    "Codigo": "IC722",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_topografia_0.pdf"
+  },
+  {
+    "Codigo": "IC706",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_coordenadas.pdf"
+  },
+  {
+    "Codigo": "IC718",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_inf_geog_2.pdf"
+  },
+  {
+    "Codigo": "IC707",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topografia_iii.pdf"
+  },
+  {
+    "Codigo": "IC716",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topografia_subterranea.pdf"
+  },
+  {
+    "Codigo": "IC710",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/urbanizacion.pdf"
+  },
+  {
+    "Codigo": "IC733",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/catastro.pdf"
+  },
+  {
+    "Codigo": "IC732",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/control_topografico_vias_de_comunicacion.pdf"
+  },
+  {
+    "Codigo": "IC730",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/hidrologia_superficial.pdf"
+  },
+  {
+    "Codigo": "IC731",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/instalaciones_deportivas.pdf"
+  },
+  {
+    "Codigo": "IC734",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/montaje_industrial.pdf"
+  },
+  {
+    "Codigo": "IC729",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topografia_costera_0.pdf"
+  },
+  {
+    "Codigo": "IB149",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/aplicaciones_mecanica_cuantica.pdf"
+  },
+  {
+    "Codigo": "IB139",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/comunicaciones_opticas_i.pdf"
+  },
+  {
+    "Codigo": "IB140",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/comunicaciones_opticas_ii.pdf"
+  },
+  {
+    "Codigo": "IB141",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/diseno_mecanico.pdf"
+  },
+  {
+    "Codigo": "IB142",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/diseno_optico.pdf"
+  },
+  {
+    "Codigo": "IB143",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fibras_opticas_0.pdf"
+  },
+  {
+    "Codigo": "IB144",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fotometria.pdf"
+  },
+  {
+    "Codigo": "IB145",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/instrumentacion_para_sistemas_fotonicos.pdf"
+  },
+  {
+    "Codigo": "IB146",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_caracterizacion_optica.pdf"
+  },
+  {
+    "Codigo": "IB147",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laseres.pdf"
+  },
+  {
+    "Codigo": "IB148",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_cuantica.pdf"
+  },
+  {
+    "Codigo": "IB150",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/metodos_matematicos_de_la_fisica.pdf"
+  },
+  {
+    "Codigo": "IB151",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/optica_electromagnetica.pdf"
+  },
+  {
+    "Codigo": "IB152",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/optica_geometrica.pdf"
+  },
+  {
+    "Codigo": "IB153",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/optica_no_lineal.pdf"
+  },
+  {
+    "Codigo": "IB154",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/optoelectronica_0.pdf"
+  },
+  {
+    "Codigo": "IB155",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/procesamiento_de_imagenes.pdf"
+  },
+  {
+    "Codigo": "IB156",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/radiometria.pdf"
+  },
+  {
+    "Codigo": "IB157",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_conversion_de_energia.pdf"
+  },
+  {
+    "Codigo": "IB158",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_iluminacion.pdf"
+  },
+  {
+    "Codigo": "IB137",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_radiofrecuencia_0.pdf"
+  },
+  {
+    "Codigo": "IB159",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_fotonicos_0.pdf"
+  },
+  {
+    "Codigo": "IB160",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_electromagnetica_ii.pdf"
+  },
+  {
+    "Codigo": "IB126",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/circuitos_analogicos_ii.pdf"
+  },
+  {
+    "Codigo": "IB127",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/circuitos_electricos_4.pdf"
+  },
+  {
+    "Codigo": "IB128",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/electronica_integrada.pdf"
+  },
+  {
+    "Codigo": "IB129",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/estructura_de_datos_i_0.pdf"
+  },
+  {
+    "Codigo": "IB163",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/estructura_de_datos_ii_0.pdf"
+  },
+  {
+    "Codigo": "IB132",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/leyes_fundamentales_de_la_fisica_i.pdf"
+  },
+  {
+    "Codigo": "IB133",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/leyes_fundamentales_de_la_fisica_ii.pdf"
+  },
+  {
+    "Codigo": "I9881",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/metodos_matematicos_i_3.pdf"
+  },
+  {
+    "Codigo": "I9883",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/metodos_matematicos_ii_3.pdf"
+  },
+  {
+    "Codigo": "I9885",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/metodos_matematicos_iii_2.pdf"
+  },
+  {
+    "Codigo": "IB134",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_teorica_0.pdf"
+  },
+  {
+    "Codigo": "I9894",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programacion_sistemas_reconfigurables.pdf"
+  },
+  {
+    "Codigo": "I9892",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programacion_sistemas_embebidos.pdf"
+  },
+  {
+    "Codigo": "I9887",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programacion_1.pdf"
+  },
+  {
+    "Codigo": "IB130",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_problemas_de_estructura_de_datos_i.pdf"
+  },
+  {
+    "Codigo": "IB131",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_problemas_de_estructura_de_datos_ii.pdf"
+  },
+  {
+    "Codigo": "I9888",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_solucion_de_problemas_de_programacion_1.pdf"
+  },
+  {
+    "Codigo": "I9882",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_problemas_metodos_matematicos_i.pdf"
+  },
+  {
+    "Codigo": "I9884",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_problemas_metodos_matematicos_ii.pdf"
+  },
+  {
+    "Codigo": "I9886",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_problemas_metodos_matematicos_iii.pdf"
+  },
+  {
+    "Codigo": "I9893",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_problemas_programacion_sistemas_embebidos.pdf"
+  },
+  {
+    "Codigo": "I9895",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_problemas_programacion_de_sistemas_reconfigurables.pdf"
+  },
+  {
+    "Codigo": "IB136",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_medicion_0.pdf"
+  },
+  {
+    "Codigo": "IB138",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_electromagnetica_i.pdf"
+  },
+  {
+    "Codigo": "I7340",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7340_introduccion_a_la_ingenieria_industrial.pdf"
+  },
+  {
+    "Codigo": "I7341",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7341_introduccion_de_circuitos_electricos.pdf"
+  },
+  {
+    "Codigo": "I7342",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7342_diseno_de_experimentos.pdf"
+  },
+  {
+    "Codigo": "I5802",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5802_algebra_lineal_0.pdf"
+  },
+  {
+    "Codigo": "I7343",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7343_metodos_numericos.pdf"
+  },
+  {
+    "Codigo": "I7344",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7344_calculo_diferencial_0.pdf"
+  },
+  {
+    "Codigo": "I7345",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7345_calculo_integral_0.pdf"
+  },
+  {
+    "Codigo": "I7346",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7346_ecuaciones_diferenciales_ordinarias_0.pdf"
+  },
+  {
+    "Codigo": "I7347",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7347_estadistica.pdf"
+  },
+  {
+    "Codigo": "I7348",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7348_probabilidad.pdf"
+  },
+  {
+    "Codigo": "I7349",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7349_introduccion_a_las_matematicas_discretas.pdf"
+  },
+  {
+    "Codigo": "I7350",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7350_electromagnetismo_0.pdf"
+  },
+  {
+    "Codigo": "I7351",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7351_laboratorio_de_electromagnetismo.pdf"
+  },
+  {
+    "Codigo": "I7352",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7352_taller_de_resolucion_de_problemas_de_electromagnetismo.pdf"
+  },
+  {
+    "Codigo": "I7353",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7353_mecanica.pdf"
+  },
+  {
+    "Codigo": "I7354",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7354_laboratorio_de_mecanica.pdf"
+  },
+  {
+    "Codigo": "I7355",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7355_taller_de_resolucion_de_problemas_de_mecanica.pdf"
+  },
+  {
+    "Codigo": "I7356",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7356_quimica_basica.pdf"
+  },
+  {
+    "Codigo": "I7357",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7357_administracion_de_personal.pdf"
+  },
+  {
+    "Codigo": "I6494",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6494_desarrollo_organizacional.pdf"
+  },
+  {
+    "Codigo": "I7358",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7358_diseno_de_sistemas_de_produccion_0.pdf"
+  },
+  {
+    "Codigo": "I7359",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7359_ergonomia.pdf"
+  },
+  {
+    "Codigo": "I7360",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7360_ingenieria_de_estandares.pdf"
+  },
+  {
+    "Codigo": "I7361",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7361_ingenieria_de_metodos.pdf"
+  },
+  {
+    "Codigo": "I7362",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7362_laboratorio_de_ergonomia.pdf"
+  },
+  {
+    "Codigo": "I7363",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7363_laboratorio_de_ingenieria_de_metodos.pdf"
+  },
+  {
+    "Codigo": "I7364",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7364_legislacion.pdf"
+  },
+  {
+    "Codigo": "I7365",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7365_psicologia_industrial_0.pdf"
+  },
+  {
+    "Codigo": "I7366",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7366_seguridad_e_higiene_industrial.pdf"
+  },
+  {
+    "Codigo": "I7367",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7367_taller_de_redaccion_tecnica_0.pdf"
+  },
+  {
+    "Codigo": "I7368",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7368_termodinamica_0.pdf"
+  },
+  {
+    "Codigo": "I7369",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7369_seminario_del_estudio_del_trabajo.pdf"
+  },
+  {
+    "Codigo": "I7370",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7370_administracion.pdf"
+  },
+  {
+    "Codigo": "I7371",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7371_control_de_almacenes_e_inventarios.pdf"
+  },
+  {
+    "Codigo": "I7372",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7372_electronica_industrial_0.pdf"
+  },
+  {
+    "Codigo": "I7373",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7373_elementos_de_neumatica_e_hidraulica.pdf"
+  },
+  {
+    "Codigo": "I7374",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7374_laboratorio_de_automatizacion_y_robotica.pdf"
+  },
+  {
+    "Codigo": "I7375",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7375_logistica_y_cadena_de_suministro.pdf"
+  },
+  {
+    "Codigo": "I7376",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7376_planeacion_y_control_de_la_produccion_i.pdf"
+  },
+  {
+    "Codigo": "I7377",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7377_planeacion_y_control_de_la_produccion_ii.pdf"
+  },
+  {
+    "Codigo": "I7378",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7378_procesos_de_manufactura.pdf"
+  },
+  {
+    "Codigo": "I7379",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7379_seminario_de_ingenieria_en_produccion_y_manufactura.pdf"
+  },
+  {
+    "Codigo": "I7380",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7380_aseguramiento_y_administracion_de_la_calidad.pdf"
+  },
+  {
+    "Codigo": "I6488",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6488_calidad_total_1.pdf"
+  },
+  {
+    "Codigo": "I7381",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7381_etica_profesional.pdf"
+  },
+  {
+    "Codigo": "I7382",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7382_laboratorio_de_control_estadistico.pdf"
+  },
+  {
+    "Codigo": "I7383",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7383_laboratorio_de_metrologia.pdf"
+  },
+  {
+    "Codigo": "I7384",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7384_seminario_de_administracion_de_la_calidad.pdf"
+  },
+  {
+    "Codigo": "I7385",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7385_analisis_de_decisiones.pdf"
+  },
+  {
+    "Codigo": "I7386",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7386_investigacion_de_operaciones_i.pdf"
+  },
+  {
+    "Codigo": "I7387",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7387_investigacion_de_operaciones_ii.pdf"
+  },
+  {
+    "Codigo": "I7388",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7388_laboratorio_de_simulacion.pdf"
+  },
+  {
+    "Codigo": "I7389",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7389_seminario_de_optimizacion.pdf"
+  },
+  {
+    "Codigo": "I7390",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7390_ingenieria_de_los_materiales.pdf"
+  },
+  {
+    "Codigo": "I7391",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7391_diseno_asisitido_por_computadora.pdf"
+  },
+  {
+    "Codigo": "I7392",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7392_evaluacion_economica.pdf"
+  },
+  {
+    "Codigo": "I6491",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6491_finanza.pdf"
+  },
+  {
+    "Codigo": "I7393",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7393_gestion_ambiental.pdf"
+  },
+  {
+    "Codigo": "I7394",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7394_ingenieria_economica.pdf"
+  },
+  {
+    "Codigo": "I6493",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6493_problemas_socioec._y_polit._de_mexico.pdf"
+  },
+  {
+    "Codigo": "I7395",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7395_taller_de_investigacion.pdf"
+  },
+  {
+    "Codigo": "I7396",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7396_seminario_de_evaluacion_de_proyectos.pdf"
+  },
+  {
+    "Codigo": "I7403",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7403_mercadotecnia.pdf"
+  },
+  {
+    "Codigo": "I7404",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7404_programacion_aplicada.pdf"
+  },
+  {
+    "Codigo": "I7405",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7405_filosofia_y_ciencia.pdf"
+  },
+  {
+    "Codigo": "I7473",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7473_planeacion_estrategica.pdf"
+  },
+  {
+    "Codigo": "I7406",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7406_liderazgo.pdf"
+  },
+  {
+    "Codigo": "I7407",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7407_taller_de_expresion_oral.pdf"
+  },
+  {
+    "Codigo": "I7408",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7408_diseno_de_elementos_de_maquinas.pdf"
+  },
+  {
+    "Codigo": "I7409",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7409_economia_matematica.pdf"
+  },
+  {
+    "Codigo": "I7410",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7410_ingenieria_de_sistemas.pdf"
+  },
+  {
+    "Codigo": "I5900",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5900_ingenieriasoftwareii.pdf"
+  },
+  {
+    "Codigo": "I5901",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5901_controldeproyectos.pdf"
+  },
+  {
+    "Codigo": "I5902",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5902_administracionbasesdatos.pdf"
+  },
+  {
+    "Codigo": "I5903",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5903_usoadaptacionexplotacionso.pdf"
+  },
+  {
+    "Codigo": "I5904",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5904_seminariousoadaptacionexplotacionso.pdf"
+  },
+  {
+    "Codigo": "I5905",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5905_seguridaddelainformacion.pdf"
+  },
+  {
+    "Codigo": "I5906",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/almacenesdatos.pdf"
+  },
+  {
+    "Codigo": "I5907",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5907_administracionderedes.pdf"
+  },
+  {
+    "Codigo": "I5908",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/administracionservidores.pdf"
+  },
+  {
+    "Codigo": "I5910",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/hipermedia_0.pdf"
+  },
+  {
+    "Codigo": "I5911",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5911_mineriadedatos.pdf"
+  },
+  {
+    "Codigo": "I5912",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5912_clasificacioninteligentedatos.pdf"
+  },
+  {
+    "Codigo": "I5913",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5913_sistemasbasadosenconocimiento.pdf"
+  },
+  {
+    "Codigo": "I5914",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5914_seminariodesoluciondeproblemasdesistemasbasadosenconocimientos.pdf"
+  },
+  {
+    "Codigo": "I7415",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7415.pdf"
+  },
+  {
+    "Codigo": "I6920",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6920.pdf"
+  },
+  {
+    "Codigo": "I7418",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7418.pdf"
+  },
+  {
+    "Codigo": "I5799",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5799.pdf"
+  },
+  {
+    "Codigo": "I7412",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7412.pdf"
+  },
+  {
+    "Codigo": "I7421",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7421.pdf"
+  },
+  {
+    "Codigo": "I7416",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7416.pdf"
+  },
+  {
+    "Codigo": "I7413",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7413.pdf"
+  },
+  {
+    "Codigo": "I7424",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7424.pdf"
+  },
+  {
+    "Codigo": "I7423",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7423_0.pdf"
+  },
+  {
+    "Codigo": "I7420",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7420_0.pdf"
+  },
+  {
+    "Codigo": "I7422",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7422.pdf"
+  },
+  {
+    "Codigo": "I7417",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7417.pdf"
+  },
+  {
+    "Codigo": "I7414",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7414.pdf"
+  },
+  {
+    "Codigo": "I7464",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7464.pdf"
+  },
+  {
+    "Codigo": "I7465",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7465.pdf"
+  },
+  {
+    "Codigo": "I7466",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7466.pdf"
+  },
+  {
+    "Codigo": "I7467",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7467_0.pdf"
+  },
+  {
+    "Codigo": "I7468",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/tall_de_mediciones.pdf"
+  },
+  {
+    "Codigo": "I7450",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/lab_maq_hidraulicas.pdf"
+  },
+  {
+    "Codigo": "I7452",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/maq_hidraulicas.pdf"
+  },
+  {
+    "Codigo": "I7451",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/lab_proc_manu.pdf"
+  },
+  {
+    "Codigo": "I7469",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_vi.pdf"
+  },
+  {
+    "Codigo": "I7453",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/proc_de_manu.pdf"
+  },
+  {
+    "Codigo": "I7470",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_vii.pdf"
+  },
+  {
+    "Codigo": "I7455",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/maq_elec_i.pdf"
+  },
+  {
+    "Codigo": "I7460",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/lab_maq_elec_i.pdf"
+  },
+  {
+    "Codigo": "I7454",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/maq_termicas_ii.pdf"
+  },
+  {
+    "Codigo": "I7471",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_viii.pdf"
+  },
+  {
+    "Codigo": "I7457",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sis_con_secuencial.pdf"
+  },
+  {
+    "Codigo": "I7458",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/lab_sis_con_secuencial.pdf"
+  },
+  {
+    "Codigo": "I7462",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/redes_electricas.pdf"
+  },
+  {
+    "Codigo": "I7463",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sub_electricas.pdf"
+  },
+  {
+    "Codigo": "I7459",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/lab_maq_elec_ii.pdf"
+  },
+  {
+    "Codigo": "I7456",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/maq_elec_ii.pdf"
+  },
+  {
+    "Codigo": "I7461",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ref_aire_acond.pdf"
+  },
+  {
+    "Codigo": "I7472",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_ix.pdf"
+  },
+  {
+    "Codigo": "I7438",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ing_de_costos.pdf"
+  },
+  {
+    "Codigo": "I6184",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6184.pdf"
+  },
+  {
+    "Codigo": "I7429",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7429.pdf"
+  },
+  {
+    "Codigo": "I7439",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7439.pdf"
+  },
+  {
+    "Codigo": "I7441",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7441_0.pdf"
+  },
+  {
+    "Codigo": "I7433",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7433_0.pdf"
+  },
+  {
+    "Codigo": "I7445",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7445_1.pdf"
+  },
+  {
+    "Codigo": "I7448",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i7448_2.pdf"
+  },
+  {
+    "Codigo": "I7446",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/tall_de_mediciones_0.pdf"
+  },
+  {
+    "Codigo": "I7440",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/formacion_empresarial.pdf"
+  },
+  {
+    "Codigo": "I7427",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/circuitos_electricos_3.pdf"
+  },
+  {
+    "Codigo": "I7430",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/lab_circuitos_elec.pdf"
+  },
+  {
+    "Codigo": "I7442",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/dis_elem_maquinas.pdf"
+  },
+  {
+    "Codigo": "I7447",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sis_neumaticos.pdf"
+  },
+  {
+    "Codigo": "I7431",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/lab_circuitos_elec_ii.pdf"
+  },
+  {
+    "Codigo": "I7428",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/circuitos_elec_ii.pdf"
+  },
+  {
+    "Codigo": "I7432",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/maq_termicas.pdf"
+  },
+  {
+    "Codigo": "I7443",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inst_elec_iluminacion.pdf"
+  },
+  {
+    "Codigo": "I7436",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/elec_anal_digi.pdf"
+  },
+  {
+    "Codigo": "I7425",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/ing_control.pdf"
+  },
+  {
+    "Codigo": "I7449",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_electro.pdf"
+  },
+  {
+    "Codigo": "I7444",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inst_mecanicas.pdf"
+  },
+  {
+    "Codigo": "I7437",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/automatizacion.pdf"
+  },
+  {
+    "Codigo": "I7435",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/trans_de_calor.pdf"
+  },
+  {
+    "Codigo": "I7434",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/mecanica_de_materiales.pdf"
+  },
+  {
+    "Codigo": "I5800",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5800_calculo_diferencial_e_integral.pdf"
+  },
+  {
+    "Codigo": "I5801",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5801_probabilidad_y_estadistica.pdf"
+  },
+  {
+    "Codigo": "I5804",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5804_quimica_general_ii.pdf"
+  },
+  {
+    "Codigo": "I5805",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5805_quimica_organica_i.pdf"
+  },
+  {
+    "Codigo": "I5806",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5806_quimica_organica_ii.pdf"
+  },
+  {
+    "Codigo": "I5807",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5807_mecanica.pdf"
+  },
+  {
+    "Codigo": "I5809",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5809_electricidad_y_magnetismo.pdf"
+  },
+  {
+    "Codigo": "I5810",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5810_administracion_de_recursos_humanos.pdf"
+  },
+  {
+    "Codigo": "I5811",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5811_laboratorio_de_quimica_para_ingenieros.pdf"
+  },
+  {
+    "Codigo": "I5812",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5812_fisicoquimica_para_ingenieros_i.pdf"
+  },
+  {
+    "Codigo": "I5813",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5813_fisicoquimica_para_ingenieros_ii.pdf"
+  },
+  {
+    "Codigo": "I5814",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5814_elementos_de_diseno_de_equipos_de_procesos_quimicos_0.pdf"
+  },
+  {
+    "Codigo": "I5815",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5815_seminario_de_induccion_para_ingenieros_quimicos.pdf"
+  },
+  {
+    "Codigo": "I5816",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5816_introduccion_a_la_ingenieria_ambiental.pdf"
+  },
+  {
+    "Codigo": "I5817",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5817_balances_de_materia_y_energia.pdf"
+  },
+  {
+    "Codigo": "I5818",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5818_matematicas_aplicadas_a_la_ingenieria_quimica_i.pdf"
+  },
+  {
+    "Codigo": "I5819",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5819_termodinamica_quimica_aplicada_0.pdf"
+  },
+  {
+    "Codigo": "I5820",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5820_matematicas_aplicadas_a_la_ingenieria_quimica_ii.pdf"
+  },
+  {
+    "Codigo": "I5821",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5821_introduccion_a_los_fenomenos_de_transporte.pdf"
+  },
+  {
+    "Codigo": "I5822",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5822_laboratorio_de_analisis_quimico_instrumental.pdf"
+  },
+  {
+    "Codigo": "I5823",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5823_matematicas_aplicadas_a_la_ingenieria_quimica_iii_1.pdf"
+  },
+  {
+    "Codigo": "I5824",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5824_mecanica_de_fluidos.pdf"
+  },
+  {
+    "Codigo": "I5826",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5826_manejo_y_separacion_mecanica_de_materiales_0.pdf"
+  },
+  {
+    "Codigo": "I5825",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5825_laboratorio_de_mecanica_de_fluidos_1.pdf"
+  },
+  {
+    "Codigo": "I5827",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5827_laboratorio_de_manejo_y_separacion_mecanica_de_materiales_0.pdf"
+  },
+  {
+    "Codigo": "I5828",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5828_introduccion_a_la_biotecnologia_0.pdf"
+  },
+  {
+    "Codigo": "I5829",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5829_cinetica_quimica_y_catalisis_0.pdf"
+  },
+  {
+    "Codigo": "I5830",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5830_transferencia_de_masa_0.pdf"
+  },
+  {
+    "Codigo": "I5831",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5831_laboratorio_de_transferencia_de_masa_1.pdf"
+  },
+  {
+    "Codigo": "I5832",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5832_transferencia_de_calor_0.pdf"
+  },
+  {
+    "Codigo": "I5833",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5833_laboratorio_de_transferencia_de_calor_0.pdf"
+  },
+  {
+    "Codigo": "I5834",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5834_etica_en_la_industria_0.pdf"
+  },
+  {
+    "Codigo": "I5835",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5835_seguridad_de_procesos_y_prevencion_de_perdidas.pdf"
+  },
+  {
+    "Codigo": "I5836",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5836_procesos_de_separacion_i_1.pdf"
+  },
+  {
+    "Codigo": "I5837",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5837_laboratorio_de_procesos_de_separacion_1.pdf"
+  },
+  {
+    "Codigo": "I5838",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5838_analisis_de_reactores_quimicos_0.pdf"
+  },
+  {
+    "Codigo": "I5839",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5839_laboratorio_de_reactores_quimicos_0.pdf"
+  },
+  {
+    "Codigo": "I5840",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5840_diseno_de_equipo_de_procesos.pdf"
+  },
+  {
+    "Codigo": "I5841",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5841_sistemas_de_excelencia_y_normatividad.pdf"
+  },
+  {
+    "Codigo": "I5842",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5842_modelado_dinamico_y_optimizacion_de_procesos.pdf"
+  },
+  {
+    "Codigo": "I5843",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5843_procesos_de_separacion_ii_0.pdf"
+  },
+  {
+    "Codigo": "I5844",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5844_control_de_procesos.pdf"
+  },
+  {
+    "Codigo": "I5845",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5845_laboratorio_de_control_de_procesos.pdf"
+  },
+  {
+    "Codigo": "I5846",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5846_diseno_de_plantas_y_procesos_0.pdf"
+  },
+  {
+    "Codigo": "I5847",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5847_ingenieria_de_servicios.pdf"
+  },
+  {
+    "Codigo": "I5848",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5848_ingenieria_economica.pdf"
+  },
+  {
+    "Codigo": "I5849",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5849_modulo_de_avance_del_proyecto_i.pdf"
+  },
+  {
+    "Codigo": "I5850",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5850_modulo_de_avance_del_proyecto_ii.pdf"
+  },
+  {
+    "Codigo": "I5851",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5851_modulo_de_avance_del_proyecto_iii_0.pdf"
+  },
+  {
+    "Codigo": "I5852",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5852_modulo_de_avance_del_proyecto_iv.pdf"
+  },
+  {
+    "Codigo": "I5853",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5853_ciencia_e_ingenieria_de_los_coloides.pdf"
+  },
+  {
+    "Codigo": "I5854",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5854_control_avanzado_de_procesos.pdf"
+  },
+  {
+    "Codigo": "I5855",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5855_introduccion_a_la_petroquimica.pdf"
+  },
+  {
+    "Codigo": "I5856",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5856_electroquimica.pdf"
+  },
+  {
+    "Codigo": "I5857",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5857_electroquimica_ii.pdf"
+  },
+  {
+    "Codigo": "I5858",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5858_introduccion_a_la_ciencia_y_tecnologia_de_polimeros.pdf"
+  },
+  {
+    "Codigo": "I5859",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5859_introduccion_a_la_tecnologia_de_alimentos.pdf"
+  },
+  {
+    "Codigo": "I5860",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5860_introduccion_a_la_bioingenieria.pdf"
+  },
+  {
+    "Codigo": "I5861",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5861_introduccion_a_la_ingenieria_quimica_administrativa.pdf"
+  },
+  {
+    "Codigo": "I5862",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5862_introduccion_a_la_celulosa_y_papel.pdf"
+  },
+  {
+    "Codigo": "I5863",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5863_ciencia_y_tecnologia_de_los_polimeros.pdf"
+  },
+  {
+    "Codigo": "I5864",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5864_tecnologia_de_alimentos.pdf"
+  },
+  {
+    "Codigo": "I5865",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5865_bioingenieria.pdf"
+  },
+  {
+    "Codigo": "I5866",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5866_ingenieria_quimica_administrativa.pdf"
+  },
+  {
+    "Codigo": "I5867",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5867_celulosa_y_papel.pdf"
+  },
+  {
+    "Codigo": "I5868",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5868_ingenieria_ambiental.pdf"
+  },
+  {
+    "Codigo": "I5873",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5873_algoritmos_y_programas.pdf"
+  },
+  {
+    "Codigo": "I5875",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5875_control_de_calidad_aplicada_a_procesos_de_transformacion.pdf"
+  },
+  {
+    "Codigo": "I5876",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5876_ciencia_e_ingenieria_de_los_materiales.pdf"
+  },
+  {
+    "Codigo": "I5877",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5877_tratamiento_de_aguas.pdf"
+  },
+  {
+    "Codigo": "I5878",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5878_ingenieria_de_procesos_asistida_por_computadora.pdf"
+  },
+  {
+    "Codigo": "I5874",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5874_diseno_de_experimentos.pdf"
+  },
+  {
+    "Codigo": "I5879",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5879_temas_selectos_en_ingenieria_quimica_i.pdf"
+  },
+  {
+    "Codigo": "I5880",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i5880_temas_selectos_en_ingenieria_quimica_ii.pdf"
+  },
+  {
+    "Codigo": "I6483",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6483_seminario_de_titulacion_para_ingenieros_quimicos.pdf"
+  },
+  {
+    "Codigo": "I6484",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6484_historia_de_la_tecnologia.pdf"
+  },
+  {
+    "Codigo": "I6485",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6485_certificacion_en_procesos_de_transformacion.pdf"
+  },
+  {
+    "Codigo": "I6486",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i6486_filosofia_de_la_ciencia.pdf"
+  },
+  {
+    "Codigo": "I9878",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9878_algoritmia_0.pdf"
+  },
+  {
+    "Codigo": "I9879",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9879_seminario_de_problemas_de_algoritmia_0.pdf"
+  },
+  {
+    "Codigo": "I9880",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9880_estadistica_de_procesos_estocasticos_-_sintetico.pdf"
+  },
+  {
+    "Codigo": "I9889",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inro-diseno-de-interfaces.pdf"
+  },
+  {
+    "Codigo": "I9890",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inro-electronica-de-potencia.pdf"
+  },
+  {
+    "Codigo": "I9891",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inro-procesamiento-digital-de-senales.pdf"
+  },
+  {
+    "Codigo": "I9896",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inro-redes-para-circuitos-electronicos.pdf"
+  },
+  {
+    "Codigo": "I9897",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inro-seminario-de-resolucion-de-problemas-de-redes-para-circuitos-electronicos.pdf"
+  },
+  {
+    "Codigo": "I9898",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inro-sensores-y-acondicionamiento-de-senales.pdf"
+  },
+  {
+    "Codigo": "I9899",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inro-seminario-de-resolucion-de-problemas-de-sensores-y-acondicionamiento-de-senales.pdf"
+  },
+  {
+    "Codigo": "I9900",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9900_control_i_1.pdf"
+  },
+  {
+    "Codigo": "I9901",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9901_seminario_de_control_0.pdf"
+  },
+  {
+    "Codigo": "I9902",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9902_control_ii_0.pdf"
+  },
+  {
+    "Codigo": "I9903",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9903_control_iii_0.pdf"
+  },
+  {
+    "Codigo": "I9904",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9904_control_iv.pdf"
+  },
+  {
+    "Codigo": "I9905",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9905_modelado_y_simulacion_de_sistemas_0.pdf"
+  },
+  {
+    "Codigo": "I9906",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9906_spmss.pdf"
+  },
+  {
+    "Codigo": "I9907",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9907_teoria_sistemas_i_formatoextenso.pdf"
+  },
+  {
+    "Codigo": "I9908",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9908_teoria_sistemas_ii_formatoextenso.pdf"
+  },
+  {
+    "Codigo": "I9909",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/inro-actuadores.pdf"
+  },
+  {
+    "Codigo": "I9910",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9910_robotica_movil_formatoextenso.pdf"
+  },
+  {
+    "Codigo": "I9911",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9911_sistemas_roboticos_i.pdf"
+  },
+  {
+    "Codigo": "I9912",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9912_sistemas_roboticos_ii.pdf"
+  },
+  {
+    "Codigo": "I9913",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9913_-_sistemas_inteligentes_i.pdf"
+  },
+  {
+    "Codigo": "I9914",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9914_-_sistemas_inteligentes_ii.pdf"
+  },
+  {
+    "Codigo": "I9915",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9915_-_sistemas_inteligentes_iii.pdf"
+  },
+  {
+    "Codigo": "I9916",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9916_-_sistemas_inteligentes_iv.pdf"
+  },
+  {
+    "Codigo": "I9917",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/i9917_vision_robotica.pdf"
+  },
+  {
+    "Codigo": "I5919",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_fundamentos_de_algebra.pdf"
+  },
+  {
+    "Codigo": "I5921",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fundamentos_de_geometria.pdf"
+  },
+  {
+    "Codigo": "I5923",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/conjuntos_y_numeros.pdf"
+  },
+  {
+    "Codigo": "I5924",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/computo_para_ciencias.pdf"
+  },
+  {
+    "Codigo": "I5925",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_de_espacios_vectoriales.pdf"
+  },
+  {
+    "Codigo": "I5929",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_teoria_del_calculo_i.pdf"
+  },
+  {
+    "Codigo": "I5931",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_teoria_del_calculo_ii.pdf"
+  },
+  {
+    "Codigo": "I5928",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_del_calculo_i_0.pdf"
+  },
+  {
+    "Codigo": "I5930",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_del_calculo_ii.pdf"
+  },
+  {
+    "Codigo": "I5936",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_estadistica.pdf"
+  },
+  {
+    "Codigo": "I5926",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/introduccion_analitica_a_las_geometrias_i.pdf"
+  },
+  {
+    "Codigo": "I5927",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_introduccion_analitica_a_las_geometrias_i.pdf"
+  },
+  {
+    "Codigo": "I5938",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_numerico_0.pdf"
+  },
+  {
+    "Codigo": "I5937",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/programacion_para_ciencias_0.pdf"
+  },
+  {
+    "Codigo": "I5939",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_analisis_numerico.pdf"
+  },
+  {
+    "Codigo": "I5920",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_fundamentos_de_algebra_0.pdf"
+  },
+  {
+    "Codigo": "I5922",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_fundamentos_de_geometria_0.pdf"
+  },
+  {
+    "Codigo": "I5933",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_teoria_de_ecuaciones_diferenciales_ordinarias_i.pdf"
+  },
+  {
+    "Codigo": "I5935",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_teoria_de_ecuaciones_diferenciales_ordinarias_ii.pdf"
+  },
+  {
+    "Codigo": "I5932",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_de_ecuaciones_diferenciales_ordinarias_i_0.pdf"
+  },
+  {
+    "Codigo": "I5934",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_de_ecuaciones_diferenciales_ordinarias_ii.pdf"
+  },
+  {
+    "Codigo": "I5953",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_complejo.pdf"
+  },
+  {
+    "Codigo": "I5959",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_funcional.pdf"
+  },
+  {
+    "Codigo": "I5951",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_matematico_i.pdf"
+  },
+  {
+    "Codigo": "I5955",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_matematico_ii.pdf"
+  },
+  {
+    "Codigo": "I5957",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_matematico_iii.pdf"
+  },
+  {
+    "Codigo": "I5952",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_analisis_matematico_i.pdf"
+  },
+  {
+    "Codigo": "I5956",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_analisis_matematico_ii.pdf"
+  },
+  {
+    "Codigo": "I5954",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_analisis_complejo.pdf"
+  },
+  {
+    "Codigo": "I5958",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_analsisis_matematico_iii.pdf"
+  },
+  {
+    "Codigo": "I5943",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/algebra_multilineal_0.pdf"
+  },
+  {
+    "Codigo": "I5941",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_de_grupos.pdf"
+  },
+  {
+    "Codigo": "I5966",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/metodos_estadisticos.pdf"
+  },
+  {
+    "Codigo": "I5947",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/geometria_diferencial.pdf"
+  },
+  {
+    "Codigo": "I5945",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/introduccion_analitica_a_las_geometrias_ii.pdf"
+  },
+  {
+    "Codigo": "I5946",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_introduccion_analitica_a_las_geometrias_ii.pdf"
+  },
+  {
+    "Codigo": "I5948",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/topologia.pdf"
+  },
+  {
+    "Codigo": "I5969",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/algebra_lineal_numerica.pdf"
+  },
+  {
+    "Codigo": "I5970",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_algebra_lineal_numerica_0.pdf"
+  },
+  {
+    "Codigo": "I5963",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/sistemas_de_ecuaciones_diferenciales_.pdf"
+  },
+  {
+    "Codigo": "I5964",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_sistemas_de_ecuaciones_diferenciales.pdf"
+  },
+  {
+    "Codigo": "I5944",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_algebra.pdf"
+  },
+  {
+    "Codigo": "I5950",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_calculo.pdf"
+  },
+  {
+    "Codigo": "I5965",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_ecuaciones_diferenciales.pdf"
+  },
+  {
+    "Codigo": "I5968",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_estadistica.pdf"
+  },
+  {
+    "Codigo": "I5949",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_geometria_y_topologia.pdf"
+  },
+  {
+    "Codigo": "I5960",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_metodos_analisis_0.pdf"
+  },
+  {
+    "Codigo": "I5971",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_metodos_numericos.pdf"
+  },
+  {
+    "Codigo": "I5940",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_del_modulo_de_soporte_matematico.pdf"
+  },
+  {
+    "Codigo": "I5961",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/teoria_de_ecuaciones_diferenciales_parciales_0.pdf"
+  },
+  {
+    "Codigo": "I5962",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_teoria_de_ecuaciones_diferenciales_parciales.pdf"
+  },
+  {
+    "Codigo": "I6121",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/calculo_diferencial_e_integral.pdf"
+  },
+  {
+    "Codigo": "I6122",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_general_i.pdf"
+  },
+  {
+    "Codigo": "I6123",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/introduccion_a_la_fisica_0.pdf"
+  },
+  {
+    "Codigo": "I6124",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_organica_i_0.pdf"
+  },
+  {
+    "Codigo": "I6125",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/bioestadistica_0.pdf"
+  },
+  {
+    "Codigo": "I6126",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_general_ii.pdf"
+  },
+  {
+    "Codigo": "I6127",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_analitica_i.pdf"
+  },
+  {
+    "Codigo": "I6128",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fisicoquimica_i_para_farmaceuticos_0.pdf"
+  },
+  {
+    "Codigo": "I6129",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_organica_ii.pdf"
+  },
+  {
+    "Codigo": "I6130",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_analitica_ii.pdf"
+  },
+  {
+    "Codigo": "I6131",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fisicoquimica_ii_para_farmaceuticos_0.pdf"
+  },
+  {
+    "Codigo": "I6132",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_analitica_iii.pdf"
+  },
+  {
+    "Codigo": "I6133",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_bromatologicos.pdf"
+  },
+  {
+    "Codigo": "I6134",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/bases_biologia_celular_0.pdf"
+  },
+  {
+    "Codigo": "I6135",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/morfologia_1.pdf"
+  },
+  {
+    "Codigo": "I6136",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/salud_y_sociedad_1.pdf"
+  },
+  {
+    "Codigo": "I6137",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/fisiologia_y_fundamentos_de_fisio-patologia_2.pdf"
+  },
+  {
+    "Codigo": "I6138",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/farmacologia_i_1.pdf"
+  },
+  {
+    "Codigo": "I6139",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/normatividad_y_legislacion_sanitaria_2.pdf"
+  },
+  {
+    "Codigo": "I6140",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/bioquimica_i_2.pdf"
+  },
+  {
+    "Codigo": "I6142",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/farmacologia_ii.pdf"
+  },
+  {
+    "Codigo": "I6143",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_investigacion.pdf"
+  },
+  {
+    "Codigo": "I6144",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/bioquimica_ii.pdf"
+  },
+  {
+    "Codigo": "I6154",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/microbiologia_0.pdf"
+  },
+  {
+    "Codigo": "I6146",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_parasitologia.pdf"
+  },
+  {
+    "Codigo": "I6147",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/farmacognosia.pdf"
+  },
+  {
+    "Codigo": "I6148",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/biofarmacia_y_farmacocinetica.pdf"
+  },
+  {
+    "Codigo": "I6149",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/biologia_molecular_y_genetica.pdf"
+  },
+  {
+    "Codigo": "I6150",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/toxicologia_general_0.pdf"
+  },
+  {
+    "Codigo": "I6151",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_microbiologia_clinica_0.pdf"
+  },
+  {
+    "Codigo": "I6152",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/microbiologia_aplicada_1.pdf"
+  },
+  {
+    "Codigo": "I6153",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_de_farmacos_y_medicamentos_1.pdf"
+  },
+  {
+    "Codigo": "I6155",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/aseguramiento_de_la_calidad_analitica_0.pdf"
+  },
+  {
+    "Codigo": "I6156",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/bioetica_y_deontologia_1.pdf"
+  },
+  {
+    "Codigo": "I6157",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/metodologia_de_la_investigacion_3.pdf"
+  },
+  {
+    "Codigo": "I6158",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/gerencia_y_administracion_1.pdf"
+  },
+  {
+    "Codigo": "I6159",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_tutoria_inicial_i_3.pdf"
+  },
+  {
+    "Codigo": "I6160",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_tutoria_inicial_ii.pdf"
+  },
+  {
+    "Codigo": "I6161",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_tutoria_inicial_iii.pdf"
+  },
+  {
+    "Codigo": "I6162",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_tutoria_intermedia_i.pdf"
+  },
+  {
+    "Codigo": "I6164",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_tutoria_intermedia_iii.pdf"
+  },
+  {
+    "Codigo": "I6165",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/seminario_de_tutoria_de_egreso.pdf"
+  },
+  {
+    "Codigo": "I6166",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/tecnologia_farmaceutica_i.pdf"
+  },
+  {
+    "Codigo": "I6167",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/tecnologia_farmaceutica_ii.pdf"
+  },
+  {
+    "Codigo": "I6168",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/farmacia_comunitaria_y_hospitalaria.pdf"
+  },
+  {
+    "Codigo": "I6169",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/analisis_quimico_clinicos.pdf"
+  },
+  {
+    "Codigo": "I6170",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/quimica_y_toxicologia_forense.pdf"
+  },
+  {
+    "Codigo": "I6172",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/validacion_de_procesos_y_metodos_analiticos.pdf"
+  },
+  {
+    "Codigo": "I6173",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/serivicios_farmaceuticos_hospitalarios.pdf"
+  },
+  {
+    "Codigo": "I6174",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/laboratorio_de_analisis_quimico_clinico.pdf"
+  },
+  {
+    "Codigo": "I6175",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/toxicologia_aplicada.pdf"
+  },
+  {
+    "Codigo": "I6177",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/desarrollo_sustentable.pdf"
+  },
+  {
+    "Codigo": "I6178",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/biotecnologia.pdf"
+  },
+  {
+    "Codigo": "I6185",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/control_estadist_de_la_calidad.pdf"
+  },
+  {
+    "Codigo": "I6186",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/desarrollo_de_proyectos.pdf"
+  },
+  {
+    "Codigo": "I6187",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/higiene_y_seguridad_industrial.pdf"
+  },
+  {
+    "Codigo": "I6188",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/incubadora_de_empresas.pdf"
+  },
+  {
+    "Codigo": "TS291",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/liderazgo.pdf"
+  },
+  {
+    "Codigo": "I6191",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_comunicacion_oral_y_escrita.pdf"
+  },
+  {
+    "Codigo": "I6192",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/taller_de_desarrollo_humano.pdf"
+  },
+  {
+    "Codigo": "I6193",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/practico_taller_de_manejo_de_residuos.pdf"
+  },
+  {
+    "Codigo": "I6194",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/transferencia_tecnologica.pdf"
+  },
+  {
+    "Codigo": "I6197",
+    "PDF": "http://www.pregrado.udg.mx/sites/default/files/unidadesAprendizaje/citologia_exfoliativa.pdf"
+  }
+]

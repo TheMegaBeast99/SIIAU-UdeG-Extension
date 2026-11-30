@@ -1,0 +1,3710 @@
+/* ==========================================================================
+   SIIAU UdeG - Portal Inteligente · Tema unificado
+   Paleta: azul marino #0f294a · azul #1d4ed8 · fondo #f1f5f9 · bordes #cbd5e1
+   Las clases html.siiau-legacy / siiau-home / siiau-menu / siiau-top las pone
+   early.js al inicio de la carga (sin parpadeo).
+   ========================================================================== */
+:root {
+  --sh-navy: #0f294a;
+  --sh-navy-2: #1e3a8a;
+  --sh-blue: #1d4ed8;
+  --sh-bg: #f1f5f9;
+  --sh-ink: #1e293b;
+  --sh-muted: #64748b;
+  --sh-line: #cbd5e1;
+  --sh-line-soft: #e2e8f0;
+  --sh-field: #94a3b8;
+  --sh-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html.siiau-home,
+html.siiau-home body {
+  background: var(--sh-bg) !important;
+  font-family: var(--sh-font) !important;
+}
+html.siiau-home body {
+  margin: 0 !important;
+  padding: 16px 18px 28px !important;
+  color: var(--sh-ink) !important;
+  font-size: 13px !important;
+}
+
+/* ==========================================================================
+   1. FRAMES POR DEFECTO DE SIIAU (Boleta, Ficha, Kárdex, Registro, Oferta…)
+   ========================================================================== */
+html.siiau-legacy,
+html.siiau-legacy body {
+  background: var(--sh-bg) !important;
+}
+
+html.siiau-legacy body {
+  margin: 0 !important;
+  padding: 16px 22px 28px !important;
+  height: auto !important;
+  color: var(--sh-ink) !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+}
+
+html.siiau-legacy :is(body, div, span, p, li, td, th, font, b, i, em, strong, a, label, input, select, textarea, button, h1, h2, h3, h4, center):not(.fa):not([class*="fa-"]) {
+  font-family: var(--sh-font) !important;
+}
+
+html.siiau-legacy td,
+html.siiau-legacy th {
+  font-size: 12.5px !important;
+}
+
+/* Títulos */
+html.siiau-legacy h1 {
+  display: block;
+  margin: 4px 0 16px !important;
+  padding: 2px 0 12px !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  color: var(--sh-navy) !important;
+  border-bottom: 1px solid var(--sh-line);
+  background: linear-gradient(var(--sh-blue), var(--sh-blue)) 0 100% / 56px 3px no-repeat;
+}
+
+html.siiau-legacy h1 font {
+  color: inherit !important;
+  font-size: inherit !important;
+}
+
+html.siiau-legacy h2,
+html.siiau-legacy .tgrupo,
+html.siiau-legacy .titcampana {
+  float: none !important;
+  display: block;
+  width: auto !important;
+  margin: 20px 0 10px !important;
+  padding: 2px 0 2px 10px !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.2px;
+  color: var(--sh-navy) !important;
+  background: transparent !important;
+  border-left: 4px solid var(--sh-blue);
+}
+
+html.siiau-legacy h3 {
+  margin: 12px 0 8px !important;
+  font-size: 13.5px !important;
+  color: var(--sh-navy) !important;
+}
+
+html.siiau-legacy h3 font,
+html.siiau-legacy h2 font {
+  color: inherit !important;
+}
+
+/* Títulos de página escritos con estilos en línea (Ficha, Kárdex, etc.) */
+html.siiau-legacy .titulo,
+html.siiau-legacy .titulo1,
+html.siiau-legacy div[style*="font-size:24px"],
+html.siiau-legacy div[style*="font-size: 24px"],
+html.siiau-legacy span[style*="font-size:28px"],
+html.siiau-legacy span[style*="font-size: 28px"] {
+  float: none !important;
+  display: block;
+  width: auto !important;
+  margin: 4px 0 14px !important;
+  padding: 2px 0 12px !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  text-align: left !important;
+  color: var(--sh-navy) !important;
+  background: linear-gradient(var(--sh-blue), var(--sh-blue)) 0 100% / 56px 3px no-repeat !important;
+  border-bottom: 1px solid var(--sh-line);
+}
+
+html.siiau-legacy .ttexto {
+  float: none !important;
+  width: auto !important;
+  font-size: 13px !important;
+  color: var(--sh-muted) !important;
+}
+
+html.siiau-legacy font[color="990000" i] {
+  color: #b91c1c !important;
+}
+
+html.siiau-legacy font[color="000066" i],
+html.siiau-legacy font[color="navy" i] {
+  color: var(--sh-navy) !important;
+}
+
+/* Saltos de línea consecutivos (separadores hechos con <br><br>) */
+html.siiau-legacy br + br {
+  display: none !important;
+}
+
+html.siiau-legacy hr {
+  height: 0 !important;
+  margin: 16px 0 !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sh-line) !important;
+}
+
+html.siiau-legacy a:link,
+html.siiau-legacy a:visited {
+  color: var(--sh-blue);
+  text-decoration: none;
+}
+
+html.siiau-legacy a:hover {
+  color: var(--sh-navy-2);
+  text-decoration: underline;
+}
+
+/* Tablas con encabezados: tarjeta blanca redondeada */
+html.siiau-legacy table:has(> tbody > tr > th),
+html.siiau-legacy table:has(> thead > tr > th),
+html.siiau-legacy table:has(> tr > th) {
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: #ffffff !important;
+  border: 1px solid var(--sh-line) !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  margin-top: 4px;
+}
+
+html.siiau-legacy table {
+  border-bottom-color: var(--sh-line) !important;
+}
+
+html.siiau-legacy tr {
+  background-color: transparent !important;
+  color: var(--sh-ink) !important;
+}
+
+html.siiau-legacy tr:hover td {
+  background-color: #f8fafc;
+}
+
+html.siiau-legacy td {
+  padding: 7px 10px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sh-line-soft) !important;
+  color: var(--sh-ink);
+  vertical-align: middle;
+}
+
+html.siiau-legacy table > tbody > tr:last-child > td,
+html.siiau-legacy table > tr:last-child > td {
+  border-bottom-color: transparent !important;
+}
+
+/* th = etiqueta de dato o encabezado de columna */
+html.siiau-legacy th {
+  padding: 7px 10px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sh-line-soft) !important;
+  background: #f1f5f9 !important;
+  color: #475569 !important;
+  font-weight: 600 !important;
+  text-align: left;
+}
+
+/* Barras de título de tabla (azules) */
+html.siiau-legacy th.thinfo,
+html.siiau-legacy th.thprincipal,
+html.siiau-legacy th[class*="thazul"],
+html.siiau-legacy th.encabezado1,
+html.siiau-legacy th.encabezado3,
+html.siiau-legacy th.encabezado6,
+html.siiau-legacy th.encpastel1,
+html.siiau-legacy th[bgcolor="navy" i],
+html.siiau-legacy tr[bgcolor="navy" i] > th {
+  background: linear-gradient(135deg, #0f294a 0%, #1e3a8a 100%) !important;
+  color: #ffffff !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.3px;
+  padding: 9px 12px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+html.siiau-legacy th.thinfo font,
+html.siiau-legacy th[bgcolor="navy" i] font,
+html.siiau-legacy tr[bgcolor="navy" i] > th font {
+  color: #ffffff !important;
+}
+
+html.siiau-legacy th.encabezado2,
+html.siiau-legacy th.encabezado4,
+html.siiau-legacy th.encabezado7,
+html.siiau-legacy th.encabezado,
+html.siiau-legacy th.titulos,
+html.siiau-legacy th.subtitulos,
+html.siiau-legacy tr[bgcolor="A9C0DB" i] > th {
+  background: #e2e8f0 !important;
+  color: #0f172a !important;
+  font-weight: 700 !important;
+}
+
+html.siiau-legacy td.encabezado1,
+html.siiau-legacy td.encabezado3,
+html.siiau-legacy td.thazul,
+html.siiau-legacy td.pie1,
+html.siiau-legacy td.pie3 {
+  background: var(--sh-navy) !important;
+  color: #ffffff !important;
+}
+
+html.siiau-legacy td.tddatos,
+html.siiau-legacy td.tdinfo {
+  background: transparent !important;
+}
+
+/* Formularios y botones */
+html.siiau-legacy input[type="text"],
+html.siiau-legacy input[type="password"],
+html.siiau-legacy input[type="number"],
+html.siiau-legacy input[type="date"],
+html.siiau-legacy input[type="email"],
+html.siiau-legacy input:not([type]),
+html.siiau-legacy textarea,
+html.siiau-legacy select {
+  padding: 5px 8px !important;
+  font-size: 12.5px !important;
+  color: #0f172a !important;
+  background-color: #ffffff !important;
+  border: 1px solid var(--sh-field) !important;
+  border-radius: 5px !important;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+html.siiau-legacy input[type="text"]:focus,
+html.siiau-legacy input[type="password"]:focus,
+html.siiau-legacy input[type="number"]:focus,
+html.siiau-legacy textarea:focus,
+html.siiau-legacy select:focus {
+  outline: none !important;
+  border-color: var(--sh-blue) !important;
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.15) !important;
+}
+
+html.siiau-legacy input[type="button"],
+html.siiau-legacy input[type="submit"],
+html.siiau-legacy button,
+html.siiau-legacy .boton {
+  padding: 6px 14px !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  background: var(--sh-navy) !important;
+  border: 1px solid var(--sh-navy) !important;
+  border-radius: 6px !important;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+html.siiau-legacy input[type="button"]:hover,
+html.siiau-legacy input[type="submit"]:hover,
+html.siiau-legacy button:hover,
+html.siiau-legacy .boton:hover {
+  background: var(--sh-navy-2) !important;
+  color: #ffffff !important;
+}
+
+html.siiau-legacy input[type="reset"] {
+  padding: 6px 14px !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  color: #334155 !important;
+  background: #ffffff !important;
+  border: 1px solid var(--sh-field) !important;
+  border-radius: 6px !important;
+  cursor: pointer;
+}
+
+html.siiau-legacy input:disabled,
+html.siiau-legacy button:disabled,
+html.siiau-legacy select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Ventanas modales del Kárdex y similares */
+html.siiau-legacy .modal-content {
+  border: 1px solid var(--sh-line) !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+}
+
+html.siiau-legacy .modal-header {
+  background: var(--sh-navy) !important;
+  color: #ffffff !important;
+}
+
+html.siiau-legacy .modal-header h2,
+html.siiau-legacy .modal-footer h3 {
+  margin: 0 !important;
+  color: inherit !important;
+  background: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+}
+
+html.siiau-legacy .modal-footer {
+  background: #f1f5f9 !important;
+  color: var(--sh-navy) !important;
+}
+
+/* =========================================================================
+   2. ENCABEZADO SUPERIOR (topFrame - gupprincipal.encabezado)
+   ========================================================================= */
+html.siiau-top,
+html.siiau-top body,
+body.siiau-top-body {
+  margin: 0 !important;
+  padding: 0 !important;
+  height: 54px !important;
+  overflow: hidden !important;
+  background: linear-gradient(135deg, #0b1f3a 0%, #163a66 100%) !important;
+  font-family: var(--sh-font) !important;
+  color: #ffffff !important;
+}
+
+.sh-topbar {
+  height: 54px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-sizing: border-box;
+}
+
+.sh-topbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sh-topbar-emblem {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  text-decoration: none !important;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.sh-topbar-emblem:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.sh-topbar-emblem:active {
+  transform: scale(0.95);
+}
+
+.sh-topbar-emblem:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.sh-topbar-titles {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.sh-topbar-titles strong {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #ffffff;
+}
+
+.sh-topbar-titles span {
+  font-size: 11px;
+  color: #cbd5e1;
+}
+
+.sh-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sh-topbar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none !important;
+  color: #f1f5f9 !important;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: background 0.15s ease;
+}
+
+.sh-topbar-link:hover {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff !important;
+}
+
+.sh-topbar-link-exit {
+  background: rgba(239, 68, 68, 0.18);
+  border-color: rgba(248, 113, 113, 0.35);
+  color: #fecaca !important;
+}
+
+.sh-topbar-link-exit:hover {
+  background: rgba(239, 68, 68, 0.35);
+  color: #ffffff !important;
+}
+
+/* =========================================================================
+   3. MENÚ LATERAL (Menu - gupmenug.menu_sistema y gupmenug.menu)
+   Botones con el mismo aspecto que los desplegables, sin la flecha.
+   ========================================================================= */
+html.siiau-menu,
+html.siiau-menu body,
+body.siiau-menu-body {
+  background: var(--sh-bg) !important;
+}
+
+/* Si el frame es muy bajito, el menú se desliza en vez de perder opciones */
+html.siiau-menu {
+  height: 100% !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sh-field) transparent;
+}
+
+html.siiau-menu body {
+  min-height: 100% !important;
+  overflow: visible !important;
+}
+
+body.siiau-menu-body {
+  margin: 0 !important;
+  padding: 10px 8px 68px !important;
+  color: var(--sh-ink) !important;
+  font-family: var(--sh-font) !important;
+  box-sizing: border-box !important;
+}
+
+body.siiau-menu-body form {
+  margin: 0 !important;
+}
+
+body.siiau-menu-body table {
+  width: 100% !important;
+  height: auto !important;
+  border-collapse: collapse !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.siiau-menu-body td {
+  background: transparent !important;
+  color: var(--sh-ink) !important;
+  border: 0 !important;
+  padding: 1px 0 !important;
+  font-family: var(--sh-font) !important;
+  font-size: 12.5px !important;
+}
+
+/* Título del módulo (ALUMNOS / MÓDULOS) */
+body.siiau-menu-body td.title {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  margin-bottom: 6px !important;
+  padding: 8px 10px !important;
+  background: var(--sh-navy) !important;
+  border-radius: 7px !important;
+  color: #ffffff !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.6px !important;
+  text-transform: uppercase !important;
+}
+
+body.siiau-menu-body td.title a:link,
+body.siiau-menu-body td.title a:visited {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+/* Flechas/viñetas originales fuera */
+body.siiau-menu-body img[src*="closed.gif"],
+body.siiau-menu-body img[src*="opened.gif"] {
+  display: none !important;
+}
+
+/* Etiquetas de sección (ACADÉMICA, REGISTRO…): texto informativo, no botón */
+body.siiau-menu-body td.siiau-section-label {
+  padding: 8px 2px 2px !important;
+}
+
+body.siiau-menu-body td.siiau-section-label .menusub {
+  display: flex !important;
+  align-items: center;
+  gap: 8px;
+  float: none !important;
+  position: static !important;
+  left: auto !important;
+  width: auto !important;
+  color: var(--sh-muted) !important;
+  font-size: 10.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  cursor: default;
+  user-select: none;
+}
+
+body.siiau-menu-body td.siiau-section-label .menusub::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--sh-line);
+}
+
+/* Opciones del menú: mismo aspecto que un <select>, sin flecha */
+body.siiau-menu-body .menuc {
+  float: none !important;
+  position: static !important;
+  left: auto !important;
+  width: 100% !important;
+  border: 0 !important;
+}
+
+body.siiau-menu-body .menuc:not(:has(a)) {
+  display: none !important;
+}
+
+body.siiau-menu-body .menuc > * {
+  display: block !important;
+}
+
+body.siiau-menu-body .menuc a:link,
+body.siiau-menu-body .menuc a:visited {
+  display: flex !important;
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 27px;
+  padding: 3px 8px !important;
+  background: #ffffff !important;
+  border: 1px solid var(--sh-field) !important;
+  border-radius: 5px !important;
+  color: #0f172a !important;
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+body.siiau-menu-body .menuc a:hover {
+  background: #f8fafc !important;
+  border-color: var(--sh-blue) !important;
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.15);
+  color: var(--sh-blue) !important;
+}
+
+body.siiau-menu-body .menuc a:active {
+  background: #eff6ff !important;
+}
+
+/* Selector de carrera */
+body.siiau-menu-body font {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--sh-muted) !important;
+  font-size: 10.5px !important;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+body.siiau-menu-body select.siiau-dd-native {
+  display: none !important;
+}
+
+/* Desplegable propio (selector de carrera) */
+.siiau-dd {
+  position: relative;
+  margin-top: 5px;
+  font-family: var(--sh-font);
+}
+
+.siiau-dd-btn {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 38px;
+  padding: 5px 9px !important;
+  background: linear-gradient(180deg, #ffffff, #f8fafc) !important;
+  border: 1px solid var(--sh-line) !important;
+  border-radius: 9px !important;
+  color: var(--sh-navy) !important;
+  font-family: var(--sh-font) !important;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.siiau-dd-btn:hover {
+  border-color: var(--sh-field) !important;
+}
+
+.siiau-dd.is-open .siiau-dd-btn,
+.siiau-dd-btn:focus-visible {
+  outline: none;
+  border-color: var(--sh-blue) !important;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+}
+
+.siiau-dd-label {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.15;
+}
+
+.siiau-dd-label strong {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.siiau-dd-label small {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--sh-muted);
+}
+
+.siiau-dd-chev {
+  flex-shrink: 0;
+  color: var(--sh-muted);
+  transition: transform 0.15s ease;
+}
+
+.siiau-dd.is-open .siiau-dd-chev {
+  transform: rotate(180deg);
+  color: var(--sh-blue);
+}
+
+.siiau-dd-list {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 5px);
+  z-index: 30;
+  display: none;
+  margin: 0 !important;
+  padding: 4px !important;
+  list-style: none !important;
+  background: #ffffff;
+  border: 1px solid var(--sh-line);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(15, 41, 74, 0.2);
+}
+
+.siiau-dd.is-open .siiau-dd-list {
+  display: block;
+}
+
+.siiau-dd.is-up .siiau-dd-list {
+  top: auto;
+  bottom: calc(100% + 5px);
+}
+
+.siiau-dd-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin: 0 !important;
+  padding: 7px 8px !important;
+  border-radius: 7px;
+  color: var(--sh-ink);
+  cursor: pointer;
+  list-style: none !important;
+}
+
+.siiau-dd-list li:hover,
+.siiau-dd-list li.is-active {
+  background: #f1f5f9;
+}
+
+.siiau-dd-list li.is-selected {
+  background: #eff6ff;
+  color: var(--sh-blue);
+}
+
+.siiau-dd-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.siiau-dd-main {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.siiau-dd-sub {
+  font-size: 10px;
+  color: var(--sh-muted);
+}
+
+.siiau-dd-check {
+  flex-shrink: 0;
+  color: var(--sh-blue);
+}
+
+/* Bloque original INICIO | SALIR (oculto; ahora están arriba) */
+body.siiau-menu-body td.ubica,
+body.siiau-menu-body td[bgcolor="#000000"] {
+  display: none !important;
+}
+
+/* Pie fijo: MENÚ PRINCIPAL */
+#siiau-menu-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  padding: 18px 8px 8px;
+  background: linear-gradient(to top, var(--sh-bg) 68%, rgba(241, 245, 249, 0));
+  box-sizing: border-box;
+}
+
+#siiau-menu-footer a:link,
+#siiau-menu-footer a:visited {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 9px 8px;
+  background: var(--sh-navy);
+  border: 1px solid var(--sh-navy);
+  border-radius: 6px;
+  color: #ffffff !important;
+  font-family: var(--sh-font);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  line-height: 1.1;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  box-shadow: 0 2px 6px rgba(15, 41, 74, 0.18);
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+#siiau-menu-footer a:hover {
+  background: var(--sh-navy-2);
+}
+
+#siiau-menu-footer a:active {
+  transform: translateY(1px);
+}
+
+#siiau-menu-footer svg {
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   COMPONENTES: INICIO Y CREADOR DE HORARIOS
+   ========================================================================== */
+#siiau-scheduler-root,
+#siiau-home-dashboard {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1e293b;
+  box-sizing: border-box;
+  font-size: 13px;
+}
+
+#siiau-scheduler-root {
+  background: #f1f5f9;
+  padding: 16px;
+  min-height: 100vh;
+}
+
+#siiau-home-dashboard {
+  max-width: 1180px;
+  margin: 0 auto 18px auto;
+}
+
+#siiau-scheduler-root *,
+#siiau-home-dashboard * {
+  box-sizing: border-box;
+}
+
+.sh-header {
+  background: linear-gradient(135deg, #0f294a 0%, #1e3a8a 100%);
+  color: #ffffff;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  box-shadow: 0 2px 6px rgba(15, 41, 74, 0.18);
+}
+
+.sh-header h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.sh-header span {
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.sh-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.sh-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f294a;
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Resumen Académico (Grid de métricas) */
+.sh-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.sh-stat-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.sh-stat-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #64748b;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.sh-stat-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.sh-stat-highlight {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.sh-stat-highlight .sh-stat-value {
+  color: #1d4ed8;
+  font-size: 17px;
+}
+
+.sh-progress-wrap {
+  margin-top: 8px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.sh-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #1d4ed8, #16a34a);
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.sh-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sh-field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #334155;
+}
+
+.sh-field input[type="text"],
+.sh-field select {
+  width: 100%;
+  padding: 7px 10px !important;
+}
+
+.sh-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 12px 0;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+
+.sh-checks label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.sh-materia-adder {
+  display: flex;
+  gap: 8px;
+  max-width: 440px;
+  margin-bottom: 10px;
+}
+
+.sh-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 28px;
+  margin-bottom: 14px;
+}
+
+.sh-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #e0e7ff;
+  color: #1e3a8a;
+  border: 1px solid #bfdbfe;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.sh-chip button {
+  background: none !important;
+  border: none !important;
+  color: #1e3a8a !important;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 2px !important;
+  font-size: 14px !important;
+  line-height: 1;
+}
+
+.sh-btn {
+  padding: 7px 14px !important;
+  border-radius: 6px !important;
+  border: 1px solid transparent !important;
+  font-weight: 600 !important;
+  font-size: 12.5px !important;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.15s;
+}
+
+.sh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.sh-btn-primary {
+  background: #1d4ed8 !important;
+  color: #ffffff !important;
+}
+
+.sh-btn-primary:hover:not(:disabled) {
+  background: #1e40af !important;
+}
+
+.sh-btn-success {
+  background: #15803d !important;
+  color: #ffffff !important;
+}
+
+.sh-btn-success:hover:not(:disabled) {
+  background: #166534 !important;
+}
+
+.sh-btn-outline {
+  background: #ffffff !important;
+  border-color: #94a3b8 !important;
+  color: #1e293b !important;
+}
+
+.sh-btn-outline:hover:not(:disabled) {
+  background: #f1f5f9 !important;
+}
+
+.sh-btn-danger {
+  background: #dc2626 !important;
+  color: #ffffff !important;
+}
+
+.sh-btn-danger:hover:not(:disabled) {
+  background: #b91c1c !important;
+}
+
+.sh-btn-fav {
+  background: #fef3c7 !important;
+  border-color: #f59e0b !important;
+  color: #92400e !important;
+}
+
+.sh-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.sh-table th {
+  background: #e2e8f0 !important;
+  color: #0f172a !important;
+  text-align: left;
+  padding: 7px 8px;
+  border: 1px solid #cbd5e1;
+  font-weight: 600;
+}
+
+.sh-table td {
+  padding: 6px 8px;
+  border: 1px solid #cbd5e1;
+  vertical-align: top;
+}
+
+.sh-table tr.sh-row-sin-cupo td {
+  background-color: #fee2e2 !important;
+  color: #991b1b !important;
+  border-color: #fca5a5 !important;
+  font-weight: 600;
+}
+
+.sh-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.sh-badge-ok {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.sh-badge-err {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.sh-badge-warn {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.sh-week-grid {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+  margin-bottom: 14px;
+  table-layout: fixed;
+  font-size: 11px;
+}
+
+.sh-week-grid th {
+  background: #0f294a !important;
+  color: #ffffff !important;
+  padding: 6px 4px;
+  text-align: center;
+  border: 1px solid #334155;
+}
+
+.sh-week-grid td {
+  border: 1px solid #cbd5e1;
+  height: 28px;
+  padding: 2px 4px;
+  vertical-align: middle;
+  text-align: center;
+  background: #ffffff;
+}
+
+.sh-week-hour {
+  background: #f8fafc !important;
+  font-weight: 600;
+  width: 62px;
+  color: #475569;
+}
+
+.sh-slot-filled {
+  border-radius: 4px;
+  padding: 3px 4px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 2px;
+}
+
+.sh-alert {
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.sh-alert-info {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e40af;
+}
+
+.sh-alert-warn {
+  background: #fefce8;
+  border: 1px solid #fef08a;
+  color: #854d0e;
+}
+
+.sh-alert-err {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.sh-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.sh-pagination {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+/* Contenedor de la página clásica de bienvenida debajo del dashboard */
+#siiau-legacy-welcome {
+  max-width: 1180px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 14px 18px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+/* Lista interactiva de cursos potencialmente elegibles (Proyección) */
+.sh-eligible-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.sh-eligible-search {
+  flex: 1;
+  min-width: 220px;
+  padding: 7px 10px !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 6px !important;
+  font-size: 13px !important;
+}
+
+.sh-eligible-box {
+  max-height: 290px;
+  overflow-y: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  margin-bottom: 12px;
+}
+
+.sh-eligible-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.sh-eligible-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f1f5f9 !important;
+  color: #0f294a !important;
+  font-weight: 700;
+  padding: 8px 10px !important;
+  text-align: left;
+  border-bottom: 1px solid #cbd5e1 !important;
+}
+
+.sh-eligible-table td {
+  padding: 7px 10px !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  cursor: pointer;
+}
+
+.sh-eligible-table tr:hover td {
+  background: #f8fafc !important;
+}
+
+.sh-eligible-row-selected td {
+  background: #eff6ff !important;
+  color: #1e3a8a !important;
+  font-weight: 600;
+}
+
+
+/* ==========================================================================
+   4. COMPONENTES NUEVOS DEL INICIO (hero, ciclo, resumen, información)
+   ========================================================================== */
+#siiau-home-dashboard select,
+#siiau-scheduler-root select,
+#siiau-scheduler-root input[type="text"] {
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 12.5px;
+  padding: 5px 8px;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid var(--sh-field);
+  border-radius: 5px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+#siiau-home-dashboard select:focus,
+#siiau-scheduler-root select:focus,
+#siiau-scheduler-root input[type="text"]:focus {
+  outline: none;
+  border-color: var(--sh-blue);
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.15);
+}
+
+#siiau-home-dashboard h1,
+#siiau-scheduler-root h1 {
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+.sh-kicker {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.sh-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 16px;
+  padding: 18px 20px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0f294a 0%, #1e3a8a 100%);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(15, 41, 74, 0.2);
+}
+
+.sh-hero .sh-kicker {
+  color: #93c5fd;
+}
+
+.sh-hero h1 {
+  margin: 3px 0 4px;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  color: #ffffff;
+}
+
+.sh-hero-sub {
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.sh-hero-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.sh-hero-select {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: #cbd5e1;
+}
+
+.sh-hero-select select {
+  min-width: 200px;
+  min-height: 30px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+
+.sh-hero-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sh-btn-ghost {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+}
+
+.sh-btn-ghost:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.26) !important;
+}
+
+.sh-btn-light {
+  background: #ffffff !important;
+  color: #0f294a !important;
+  border-color: #ffffff !important;
+}
+
+.sh-btn-light:hover:not(:disabled) {
+  background: #e0e7ff !important;
+}
+
+/* Ciclo actual */
+.sh-cycle {
+  border-left: 4px solid #1d4ed8;
+}
+
+.sh-cycle-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.sh-cycle-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border-radius: 10px;
+}
+
+.sh-cycle-titles {
+  flex: 1;
+  min-width: 200px;
+}
+
+.sh-cycle-name {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #0f294a;
+}
+
+.sh-cycle-code {
+  margin-left: 6px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  vertical-align: middle;
+  color: #475569;
+  background: #e2e8f0;
+  border-radius: 999px;
+}
+
+.sh-cycle-sub {
+  margin-top: 2px;
+  font-size: 12px;
+  color: #475569;
+}
+
+.sh-cycle .sh-progress-wrap {
+  margin: 12px 0 8px;
+}
+
+.sh-cycle-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  font-size: 12px;
+  color: #475569;
+}
+
+/* Resumen */
+.sh-stat-wide {
+  grid-column: span 2;
+}
+
+.sh-stat-small {
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.sh-table-compact {
+  max-width: 520px;
+}
+
+.sh-btn svg {
+  flex-shrink: 0;
+}
+
+/* Información del portal (antes la bienvenida clásica) */
+.sh-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 22px 0 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.sh-section-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #cbd5e1;
+}
+
+.sh-info-nss {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  color: #0f294a !important;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  text-decoration: none !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.sh-info-nss:hover {
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.12);
+}
+
+.sh-info-nss-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border-radius: 9px;
+}
+
+.sh-info-nss-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.sh-info-nss-text strong {
+  font-size: 13.5px;
+}
+
+.sh-info-nss-text small {
+  font-size: 11.5px;
+  color: #64748b;
+}
+
+.sh-info-nss-go {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1d4ed8;
+  white-space: nowrap;
+}
+
+.sh-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.sh-info-card {
+  padding: 14px 16px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.sh-info-card-wide {
+  grid-column: 1 / -1;
+}
+
+.sh-info-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f294a;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.sh-ico {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.sh-ico-blue {
+  color: #1d4ed8;
+  background: #eff6ff;
+}
+
+.sh-ico-amber {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.sh-ico-green {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.sh-info-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sh-info-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #334155;
+}
+
+.sh-info-list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.6em;
+  width: 6px;
+  height: 6px;
+  background: #93c5fd;
+  border-radius: 50%;
+}
+
+.sh-info-modules li {
+  display: flex;
+  flex-direction: column;
+}
+
+.sh-info-modules li strong {
+  color: #0f294a;
+}
+
+.sh-info-modules li span {
+  color: #64748b;
+}
+
+.sh-info-foot {
+  margin-top: 12px;
+  font-size: 11px;
+  text-align: right;
+  color: #94a3b8;
+}
+
+.sh-legacy-fallback {
+  font-size: 12.5px;
+}
+
+/* ==========================================================================
+   5. IMPRESIÓN
+   ========================================================================== */
+@media print {
+  html.siiau-legacy,
+  html.siiau-legacy body,
+  html.siiau-home,
+  html.siiau-home body {
+    background: #ffffff !important;
+  }
+
+  html.siiau-legacy body {
+    padding: 0 !important;
+  }
+
+  .sh-hero {
+    color: #0f294a;
+    background: #ffffff;
+    box-shadow: none;
+    border: 1px solid #cbd5e1;
+  }
+
+  .sh-hero h1,
+  .sh-hero-sub,
+  .sh-hero .sh-kicker {
+    color: #0f294a;
+  }
+
+  .sh-hero-side {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Cuadrícula semanal: solo materia y aula
+   ========================================================================== */
+.sh-week-grid td.sh-cell-block {
+  padding: 2px !important;
+  vertical-align: stretch;
+}
+
+.sh-week-grid .sh-slot-filled {
+  height: 100%;
+  min-height: 24px;
+  margin: 0;
+  padding: 5px 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.sh-slot-name {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sh-slot-room {
+  font-size: 10.5px;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.sh-diag {
+  margin-top: 10px;
+  font-size: 11.5px;
+  color: #475569;
+}
+
+.sh-diag summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.sh-diag pre {
+  margin: 6px 0 0;
+  padding: 8px 10px;
+  max-height: 180px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 11px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+
+.sh-priorities-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.sh-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   Menú: secciones desplegables (enlaces que abren otro menú)
+   ========================================================================== */
+body.siiau-menu-body td a.siiau-dd-link:link,
+body.siiau-menu-body td a.siiau-dd-link:visited {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 30px;
+  padding: 4px 10px !important;
+  background: linear-gradient(180deg, #ffffff, #eef2f7) !important;
+  border: 1px solid var(--sh-line) !important;
+  border-left: 4px solid var(--sh-blue) !important;
+  border-radius: 8px !important;
+  color: var(--sh-navy) !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.6px;
+  line-height: 1.2 !important;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.07);
+  transition: border-color 0.15s, box-shadow 0.15s, color 0.15s, transform 0.05s;
+}
+
+body.siiau-menu-body td a.siiau-dd-link::after {
+  content: "";
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-right: 2px solid currentColor;
+  border-top: 2px solid currentColor;
+  transform: rotate(45deg);
+  opacity: 0.55;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+body.siiau-menu-body td a.siiau-dd-link:hover {
+  background: linear-gradient(180deg, #ffffff, #e0e7ff) !important;
+  border-color: var(--sh-blue) !important;
+  color: var(--sh-blue) !important;
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.14);
+}
+
+body.siiau-menu-body td a.siiau-dd-link:hover::after {
+  transform: translateX(2px) rotate(45deg);
+  opacity: 1;
+}
+
+body.siiau-menu-body td a.siiau-dd-link:active {
+  transform: translateY(1px);
+}
+
+body.siiau-menu-body .menusub:has(a),
+body.siiau-menu-body td.submenu:has(a) {
+  float: none !important;
+  position: static !important;
+  width: 100% !important;
+  left: auto !important;
+}
+
+
+/* ==========================================================================
+   6. VISTA ADAPTABLE (móvil, tablet y pantallas pequeñas o grandes)
+   El menú lateral pasa a ser un panel que se abre con el botón ☰ (ver content.js).
+   ========================================================================== */
+
+/* Botón ☰ de la barra superior: solo visible en pantallas angostas */
+.sh-topbar-burger {
+  display: none;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.sh-topbar-burger:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.sh-topbar-burger:active {
+  transform: scale(0.95);
+}
+
+.sh-topbar-brand {
+  min-width: 0;
+}
+
+.sh-topbar-titles {
+  min-width: 0;
+}
+
+.sh-topbar-titles strong,
+.sh-topbar-titles span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Imágenes y campos nunca desbordan su contenedor */
+html.siiau-legacy img,
+html.siiau-home img {
+  max-width: 100%;
+  height: auto;
+}
+
+html.siiau-legacy input[type="text"],
+html.siiau-legacy input[type="password"],
+html.siiau-legacy input[type="search"],
+html.siiau-legacy select,
+html.siiau-legacy textarea {
+  max-width: 100%;
+}
+
+/* Pantallas grandes: el contenido aprovecha el ancho */
+@media (min-width: 1500px) {
+  #siiau-home-dashboard,
+  #siiau-legacy-welcome {
+    max-width: 1400px;
+  }
+}
+
+/* Tablet y móvil horizontal */
+@media (max-width: 900px) {
+  html.siiau-legacy body {
+    padding: 12px 12px 24px !important;
+  }
+
+  html.siiau-home body {
+    padding: 12px 12px 24px !important;
+  }
+
+  /* Tablas clásicas anchas: se desliza el frame en vez de cortarse */
+  html.siiau-legacy,
+  html.siiau-home {
+    overflow-x: auto !important;
+  }
+
+  .sh-hero {
+    padding: 14px 14px;
+  }
+
+  .sh-hero-side {
+    width: 100%;
+  }
+
+  .sh-hero-select select {
+    min-width: 0;
+    width: 100%;
+  }
+
+  #siiau-scheduler-root {
+    padding: 10px;
+  }
+
+  .sh-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .sh-materia-adder {
+    max-width: 100%;
+  }
+
+  /* Horario semanal: se desliza horizontalmente dentro de su caja */
+  .sh-scroll-x {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .sh-week-grid {
+    min-width: 600px;
+  }
+
+  .sh-week-grid td,
+  .sh-week-grid th {
+    min-width: 84px;
+  }
+
+  .sh-week-grid .sh-week-hour {
+    min-width: 54px;
+    width: 54px;
+  }
+
+  /* Tablas de datos de los componentes de la extensión: la tarjeta se desliza, la tabla no se deforma */
+  .sh-card {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .sh-card .sh-table {
+    min-width: 520px;
+  }
+
+  .sh-card .sh-eligible-table {
+    min-width: 480px;
+  }
+}
+
+/* Móvil vertical */
+@media (max-width: 600px) {
+  html.siiau-legacy body,
+  html.siiau-home body {
+    padding: 8px 8px 20px !important;
+  }
+
+  html.siiau-legacy h1 {
+    font-size: 17px;
+  }
+
+  .sh-card {
+    padding: 12px;
+  }
+
+  .sh-hero h1 {
+    font-size: 18px;
+  }
+
+  .sh-hero-actions,
+  .sh-toolbar,
+  .sh-pagination {
+    width: 100%;
+  }
+
+  .sh-hero-actions .sh-btn,
+  .sh-toolbar .sh-btn {
+    flex: 1 1 140px;
+    justify-content: center;
+  }
+
+  .sh-cycle-name {
+    font-size: 17px;
+  }
+
+  .sh-eligible-search {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .sh-materia-adder {
+    flex-wrap: wrap;
+  }
+
+  /* Objetivos táctiles más cómodos */
+  .sh-btn,
+  html.siiau-legacy input[type="button"],
+  html.siiau-legacy input[type="submit"],
+  html.siiau-legacy button {
+    min-height: 36px;
+  }
+
+  html.siiau-legacy input[type="text"],
+  html.siiau-legacy input[type="password"],
+  html.siiau-legacy select {
+    font-size: 16px !important; /* evita el zoom automático en iOS */
+  }
+}
+
+/* Modo compacto (activado por content.js cuando el ancho es pequeño) */
+html.siiau-compact-top .sh-topbar {
+  padding: 0 10px;
+  gap: 8px;
+}
+
+html.siiau-compact-top .sh-topbar-burger {
+  display: inline-flex;
+}
+
+html.siiau-compact-top .sh-topbar-brand {
+  gap: 8px;
+  flex: 1;
+}
+
+html.siiau-compact-top .sh-topbar-titles span {
+  display: none;
+}
+
+html.siiau-compact-top .sh-topbar-titles strong {
+  font-size: 14px;
+}
+
+html.siiau-compact-top .sh-topbar-actions {
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+html.siiau-compact-top .sh-topbar-link {
+  padding: 6px 9px;
+  font-size: 11.5px;
+}
+
+/* En el menú de pantalla completa (móvil) los botones son más grandes y fáciles de tocar */
+html.siiau-compact-menu body.siiau-menu-body {
+  padding: 12px 14px 76px !important;
+}
+
+html.siiau-compact-menu body.siiau-menu-body .menuc a:link,
+html.siiau-compact-menu body.siiau-menu-body .menuc a:visited {
+  min-height: 36px;
+  font-size: 13.5px !important;
+}
+
+html.siiau-compact-menu body.siiau-menu-body td a.siiau-dd-link:link,
+html.siiau-compact-menu body.siiau-menu-body td a.siiau-dd-link:visited {
+  min-height: 38px;
+  font-size: 12.5px !important;
+}
+
+@media (max-width: 420px) {
+  html.siiau-compact-top .sh-topbar {
+    padding: 0 6px;
+    gap: 5px;
+  }
+
+  html.siiau-compact-top .sh-topbar-brand {
+    gap: 5px;
+  }
+
+  html.siiau-compact-top .sh-topbar-actions {
+    gap: 4px;
+  }
+
+  html.siiau-compact-top .sh-topbar-link {
+    padding: 6px 7px;
+    font-size: 11px;
+  }
+
+  html.siiau-compact-top .sh-topbar-burger {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+@media (max-width: 340px) {
+  html.siiau-compact-top #siiau-hat-btn {
+    display: none;
+  }
+}
+
+/* Botón rojo "Darse de baja" (junto a Portal SIIAU) */
+button.sh-topbar-link-baja {
+  font-family: var(--sh-font);
+  cursor: pointer;
+  background: rgba(220, 38, 38, 0.9) !important;
+  border: 1px solid rgba(254, 202, 202, 0.55) !important;
+  color: #ffffff !important;
+  white-space: nowrap;
+}
+
+button.sh-topbar-link-baja:hover {
+  background: #dc2626 !important;
+}
+
+.sh-topbar-link {
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  html.siiau-compact-top .sh-topbar-titles {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   7. ENLACES A PROGRAMAS DE ESTUDIO (PDF) - claves de materia
+   ========================================================================== */
+a.siiau-pdf-code,
+a.siiau-pdf-code:link,
+a.siiau-pdf-code:visited,
+a[data-siiau-pdf] {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-decoration-color: var(--sh-blue);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+a.siiau-pdf-code:hover,
+a[data-siiau-pdf]:hover {
+  color: var(--sh-blue) !important;
+  text-decoration-style: solid;
+}
+
+
+/* ==========================================================================
+   8. MÓVIL: tablas apiladas como tarjetas y horario semanal ajustado al ancho
+   ========================================================================== */
+@media (max-width: 640px) {
+  /* Horario semanal: cabe en pantalla (sin deslizar) */
+  .sh-scroll-x {
+    overflow-x: visible;
+  }
+
+  .sh-week-grid {
+    min-width: 0 !important;
+    width: 100% !important;
+    table-layout: fixed;
+    font-size: 9px;
+  }
+
+  .sh-week-grid th,
+  .sh-week-grid td {
+    min-width: 0 !important;
+    padding: 1px 2px;
+    overflow: hidden;
+    word-break: break-word;
+    line-height: 1.15;
+  }
+
+  .sh-week-grid th:first-child,
+  .sh-week-grid .sh-week-hour {
+    width: 34px !important;
+    min-width: 0 !important;
+    font-size: 8.5px;
+  }
+
+  .sh-week-grid .sh-slot-filled {
+    padding: 2px;
+    font-size: 8.5px;
+    overflow: hidden;
+  }
+
+  .sh-week-grid .sh-slot-room {
+    display: none;
+  }
+
+  .sh-week-grid .sh-slot-name {
+    font-size: 8.5px;
+    line-height: 1.15;
+    word-break: break-word;
+  }
+
+  /* Tablas de datos: cada fila es una tarjeta */
+  .sh-card {
+    overflow-x: visible;
+  }
+
+  table.sh-table,
+  table.sh-eligible-table {
+    display: block;
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+  table.sh-table thead,
+  table.sh-eligible-table thead {
+    display: none;
+  }
+
+  table.sh-table tbody,
+  table.sh-eligible-table tbody {
+    display: block;
+  }
+
+  table.sh-table tr,
+  table.sh-eligible-table tr {
+    display: block;
+    margin-bottom: 8px;
+    padding: 6px 10px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+  }
+
+  table.sh-table td,
+  table.sh-eligible-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    width: auto !important;
+    padding: 3px 0 !important;
+    border: 0 !important;
+    text-align: right !important;
+    word-break: break-word;
+  }
+
+  table.sh-table td[data-label]::before,
+  table.sh-eligible-table td[data-label]::before {
+    content: attr(data-label);
+    flex-shrink: 0;
+    max-width: 42%;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #64748b;
+    text-align: left;
+  }
+
+  /* Tablas clásicas de SIIAU: letra y espacios más compactos para que quepan */
+  html.siiau-legacy table {
+    max-width: 100% !important;
+  }
+
+  html.siiau-legacy select {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  html.siiau-legacy input:not([type]),
+  html.siiau-legacy input[type="text"],
+  html.siiau-legacy input[type="password"],
+  html.siiau-legacy input[type="search"],
+  html.siiau-legacy input[type="email"],
+  html.siiau-legacy input[type="number"] {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  html.siiau-legacy h1,
+  html.siiau-legacy hr {
+    max-width: 100% !important;
+    word-break: break-word;
+  }
+
+  html.siiau-legacy td,
+  html.siiau-legacy th {
+    padding: 3px 4px !important;
+    font-size: 11px !important;
+    white-space: normal !important;
+    word-break: break-word;
+  }
+}
+
+/* ==========================================================================
+   9. NUEVAS FUNCIONES: tooltips, requisitos, clases virtuales, registro, Oferta,
+      menú desplegable y páginas rediseñadas
+   ========================================================================== */
+
+/* ---- Páginas reconstruidas por la extensión (el contenido original queda oculto) ---- */
+body.sh-page-rebuilt > *:not(#sh-page-ui):not(.sh-tip):not(#sh-reg-banner):not(#sh-oferta-volver):not(script):not(style) {
+  display: none !important;
+}
+
+#sh-page-ui {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 4px 0 28px;
+  font-family: var(--sh-font);
+  color: var(--sh-ink);
+}
+
+.sh-page-head {
+  margin-bottom: 14px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  color: #fff;
+  background: linear-gradient(135deg, #0f294a 0%, #1e3a8a 100%);
+  box-shadow: 0 8px 22px rgba(15, 41, 74, 0.2);
+}
+
+.sh-page-head h1 {
+  margin: 2px 0 0 !important;
+  color: #fff !important;
+  font-size: 22px !important;
+  line-height: 1.2;
+}
+
+.sh-page-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #93c5fd;
+}
+
+.sh-page-status {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #dbeafe;
+}
+
+.sh-head-imss {
+  background: linear-gradient(135deg, #065f46 0%, #0f766e 100%);
+}
+
+.sh-head-imss .sh-page-kicker,
+.sh-head-imss .sh-page-status {
+  color: #d1fae5;
+}
+
+.sh-head-o365 {
+  background: linear-gradient(135deg, #1d4ed8 0%, #0ea5e9 100%);
+}
+
+.sh-head-o365 .sh-page-kicker,
+.sh-head-o365 .sh-page-status {
+  color: #e0f2fe;
+}
+
+.sh-hint {
+  margin: 12px 2px;
+  font-size: 12.5px;
+  color: var(--sh-muted);
+}
+
+.sh-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+}
+
+.sh-info-grid > div,
+.sh-info-line {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  background: #f8fafc;
+  border: 1px solid var(--sh-line);
+  border-radius: 8px;
+}
+
+.sh-info-line {
+  margin-top: 8px;
+}
+
+.sh-info-grid small,
+.sh-info-line small {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--sh-muted);
+}
+
+.sh-help p {
+  margin: 4px 0 0;
+  line-height: 1.5;
+  font-size: 13px;
+}
+
+.sh-empty {
+  text-align: center;
+  padding: 26px 18px;
+}
+
+.sh-empty-icon {
+  color: var(--sh-blue);
+}
+
+.sh-empty h3 {
+  margin: 6px 0;
+  font-size: 17px;
+}
+
+.sh-empty p {
+  margin: 0 auto;
+  max-width: 460px;
+  color: var(--sh-muted);
+  line-height: 1.5;
+}
+
+.sh-details {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: #fff;
+  border: 1px solid var(--sh-line);
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.sh-details summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+/* ---- Tooltips de materias ---- */
+.sh-tip {
+  position: fixed;
+  z-index: 2147483000;
+  max-width: 330px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #0f172a;
+  color: #e2e8f0;
+  font: 12px/1.4 var(--sh-font);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.35);
+  pointer-events: none;
+}
+
+.sh-tip[hidden] {
+  display: none;
+}
+
+.sh-tip-head {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.sh-tip-head strong {
+  color: #93c5fd;
+  font-size: 13px;
+}
+
+.sh-tip-head span {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.sh-tip-rows > div {
+  display: flex;
+  gap: 8px;
+  padding: 2px 0;
+}
+
+.sh-tip-rows b {
+  flex: 0 0 92px;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.sh-tip-rows em {
+  color: #94a3b8;
+}
+
+.sh-tip-pill {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.sh-tip-pill.is-num {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.sh-tip-pill.is-acr {
+  background: #047857;
+  color: #fff;
+}
+
+.sh-tip-note,
+.sh-tip-foot,
+.sh-tip-time {
+  margin-top: 6px;
+  color: #cbd5e1;
+  font-size: 11.5px;
+}
+
+.sh-tip-foot {
+  color: #86efac;
+}
+
+/* Elementos con tooltip */
+[data-sh-clave]:not(tr):not(button) {
+  cursor: help;
+}
+
+/* ---- Avisos de requisitos en el creador de horarios ---- */
+.sh-req {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #fcd34d;
+  background: #fffbeb;
+  color: #78350f;
+}
+
+.sh-req.is-info {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+  color: #1e3a8a;
+}
+
+.sh-req-title {
+  font-weight: 800;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.sh-req ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.sh-req-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  font-size: 12.5px;
+}
+
+.sh-req-item .sh-btn {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.sh-req-chip,
+.sh-tipo-badge,
+.sh-pill {
+  display: inline-block;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.sh-req-chip {
+  margin: 1px;
+  padding: 2px 7px;
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: #1d4ed8;
+  cursor: pointer;
+}
+
+.sh-tipo-badge {
+  min-width: 18px;
+  margin-right: 2px;
+  padding: 2px 5px;
+  text-align: center;
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.sh-pill {
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.sh-pill.is-num {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.sh-pill.is-acr {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* ---- Clases virtuales fuera de la cuadrícula ---- */
+.sh-virtual {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border: 1px dashed #93c5fd;
+  border-radius: 10px;
+  background: #f0f9ff;
+}
+
+.sh-virtual-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #0c4a6e;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.sh-virtual-title small {
+  margin-left: auto;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.sh-virtual-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sh-virtual-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 6px 10px;
+  background: #fff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.sh-virtual-chip em {
+  font-style: normal;
+  color: #0369a1;
+  font-weight: 700;
+}
+
+.sh-virtual-chip small {
+  color: #64748b;
+}
+
+/* ---- Registro de materias / Agenda: encabezado de estado, datos y cuenta regresiva ---- */
+.sh-reg {
+  --reg-a: #1e3a8a;
+  --reg-b: #3b82f6;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--sh-line);
+  box-shadow: var(--sh-shadow, 0 6px 18px rgba(15, 23, 42, 0.1));
+  color: var(--sh-ink);
+}
+
+.sh-reg[data-estado="espera"] { --reg-a: #1e3a8a; --reg-b: #3b82f6; }
+.sh-reg[data-estado="activo"] { --reg-a: #047857; --reg-b: #16a34a; }
+.sh-reg[data-estado="terminado"] { --reg-a: #0f294a; --reg-b: #1e3a8a; }
+
+.sh-reg-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 16px;
+  background: linear-gradient(135deg, var(--reg-a) 0%, var(--reg-b) 100%);
+  color: #fff;
+}
+
+.sh-reg-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+}
+
+.sh-reg-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0.7;
+}
+
+.sh-reg[data-estado="activo"] .sh-reg-dot {
+  background: #bbf7d0;
+  opacity: 1;
+  animation: sh-reg-pulso 1.3s infinite;
+}
+
+@keyframes sh-reg-pulso {
+  0% { box-shadow: 0 0 0 0 rgba(187, 247, 208, 0.8); }
+  100% { box-shadow: 0 0 0 10px rgba(187, 247, 208, 0); }
+}
+
+.sh-reg-badge {
+  flex-shrink: 0;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #fff;
+  background: #d97706;
+}
+
+.sh-reg[data-estado="activo"] .sh-reg-badge { background: #fff; color: #166534; }
+.sh-reg[data-estado="terminado"] .sh-reg-badge { background: #dc2626; }
+
+.sh-reg-centro {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 13px 16px 14px;
+}
+
+.sh-reg-centro small,
+.sh-reg-cell > small {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--sh-muted);
+}
+
+.sh-reg-centro b {
+  font-size: 16px;
+  line-height: 1.3;
+  color: #0f294a;
+}
+
+.sh-reg-grid {
+  display: grid;
+  grid-template-columns: 0.75fr 1.15fr 1.15fr 1.75fr;
+  border-top: 1px solid var(--sh-line-soft);
+}
+
+.sh-reg-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  padding: 12px 16px;
+  border-left: 1px solid var(--sh-line-soft);
+}
+
+.sh-reg-cell:first-child { border-left: 0; }
+
+.sh-reg-cell > b {
+  font-size: 15px;
+  line-height: 1.25;
+  color: #0f294a;
+}
+
+.sh-reg-cell > em {
+  font-style: normal;
+  font-size: 12px;
+  color: #1d4ed8;
+}
+
+.sh-reg-side {
+  justify-content: center;
+  gap: 8px;
+  background: #e2e8f0;
+}
+
+.sh-reg-clock {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.sh-reg-clock:empty { display: none; }
+
+.sh-reg-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 0;
+  min-width: 40px;
+  padding: 5px 4px;
+  border-radius: 8px;
+  background: #fff;
+  color: #0f294a;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.1);
+}
+
+.sh-reg-box b {
+  font-size: 18px;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.sh-reg-box small {
+  font-size: 9px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--sh-muted);
+}
+
+.sh-reg[data-estado="activo"] .sh-reg-box {
+  border: 1px solid #86efac;
+}
+
+.sh-reg-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: #cbd5e1;
+  overflow: hidden;
+}
+
+.sh-reg-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--reg-b);
+  transition: width 1s linear;
+}
+
+.sh-reg-actions .sh-btn {
+  box-sizing: border-box;
+  width: 100%;
+  justify-content: center;
+  white-space: nowrap;
+  font-weight: 800;
+}
+
+.sh-reg-foot {
+  padding: 11px 16px;
+  border-top: 1px solid #fed7aa;
+  background: #fff4ec;
+  color: #9a3412;
+  font-size: 12.5px;
+}
+
+.sh-reg[data-estado="espera"] .sh-reg-foot { background: #eff6ff; border-top-color: #bfdbfe; color: #1e3a8a; }
+.sh-reg[data-estado="activo"] .sh-reg-foot { background: #ecfdf5; border-top-color: #a7f3d0; color: #065f46; }
+
+.sh-reg-banner {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font: 13px/1.4 var(--sh-font);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.15);
+}
+
+.sh-reg-banner.is-ok { background: #ecfdf5; border: 1px solid #6ee7b7; color: #064e3b; }
+.sh-reg-banner.is-warn { background: #fffbeb; border: 1px solid #fcd34d; color: #78350f; }
+.sh-reg-banner.is-live { background: #eff6ff; border: 1px solid #93c5fd; color: #1e3a8a; }
+.sh-reg-banner.is-info { background: #f1f5f9; border: 1px solid #cbd5e1; color: #334155; }
+.sh-reg-ok, .sh-reg-warn { display: block; margin-top: 2px; font-weight: 600; }
+.sh-reg-banner-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+@media (max-width: 720px) {
+  .sh-reg-grid { grid-template-columns: 1fr 1fr; }
+  .sh-reg-cell:first-child { grid-column: 1 / -1; }
+  .sh-reg-cell:nth-child(2) { border-left: 0; }
+  .sh-reg-cell:nth-child(n + 2) { border-top: 1px solid var(--sh-line-soft); }
+  .sh-reg-side { grid-column: 1 / -1; border-left: 0; }
+  .sh-reg[data-estado="terminado"] .sh-reg-side { display: none; }
+}
+
+/* ---- Oferta académica (formulario nuevo) ---- */
+.sh-inline {
+  display: flex;
+  gap: 6px;
+}
+
+.sh-inline input {
+  flex: 1;
+  min-width: 0;
+}
+
+.sh-inline .sh-btn {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.of-search-box {
+  position: relative;
+}
+
+.of-search-box input {
+  width: 100%;
+  padding-left: 44px !important;
+  padding-right: 34px !important;
+  font-size: 14px !important;
+}
+
+.of-search-ico {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--sh-muted);
+  pointer-events: none;
+  display: flex;
+}
+
+.of-clear {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 50%;
+  background: #e2e8f0;
+  color: #475569;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.of-clear[hidden] {
+  display: none;
+}
+
+.of-suggest {
+  position: absolute;
+  z-index: 40;
+  left: 0;
+  right: 0;
+  top: calc(100% + 4px);
+  max-height: 300px;
+  margin: 0;
+  padding: 4px;
+  overflow-y: auto;
+  list-style: none;
+  background: #fff;
+  border: 1px solid var(--sh-field);
+  border-radius: 10px;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.18);
+}
+
+.of-suggest[hidden] {
+  display: none;
+}
+
+.of-suggest li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.of-suggest li b {
+  flex: 0 0 62px;
+  color: var(--sh-blue);
+}
+
+.of-suggest li span {
+  flex: 1;
+  min-width: 0;
+}
+
+.of-suggest li small {
+  color: var(--sh-muted);
+}
+
+.of-suggest li.is-active,
+.of-suggest li[data-i]:hover {
+  background: #eff6ff;
+}
+
+.of-sug-vacio {
+  color: var(--sh-muted);
+  cursor: default !important;
+}
+
+.of-hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--sh-muted);
+}
+
+.of-horario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.of-horario .sh-field {
+  flex: 0 1 160px;
+}
+
+.of-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--sh-line);
+  border-radius: 9px;
+  background: #f8fafc;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.of-virtual small {
+  color: var(--sh-muted);
+}
+
+.of-dias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.of-dia {
+  min-width: 52px;
+  padding: 8px 12px;
+  border: 1px solid var(--sh-field);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--sh-ink);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.12s;
+}
+
+.of-dia[aria-pressed="true"] {
+  background: var(--sh-blue);
+  border-color: var(--sh-blue);
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(29, 78, 216, 0.3);
+}
+
+.of-opciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: flex-end;
+  margin-top: 12px;
+}
+
+.of-paso {
+  flex: 0 1 220px;
+}
+
+.of-accion {
+  position: sticky;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.of-resumen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.of-resumen small {
+  font-weight: 700;
+  color: var(--sh-muted);
+}
+
+.of-chip {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e3a8a;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.of-botones {
+  display: flex;
+  gap: 8px;
+}
+
+#sh-oferta-volver {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  color: var(--sh-muted);
+}
+
+/* ---- Catálogo de cursos ---- */
+.sh-catalogo {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--sh-line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.sh-catalogo-barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.sh-catalogo-barra input[type="text"] {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+#cat-cuenta {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--sh-muted);
+}
+
+.sh-catalogo-leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  flex-basis: 100%;
+  font-size: 11.5px;
+  color: var(--sh-muted);
+}
+
+.sh-catalogo-leyenda b {
+  color: #3730a3;
+}
+
+.sh-catalogo-tabla tr[hidden] {
+  display: none;
+}
+
+.sh-row-flash td {
+  animation: sh-flash 1.6s ease-out;
+}
+
+@keyframes sh-flash {
+  0%, 40% { background: #fef08a; }
+  100% { background: transparent; }
+}
+
+/* ---- NSS: pasos numerados ---- */
+.sh-steps {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.sh-steps > li {
+  display: flex;
+  gap: 12px;
+  padding: 12px 14px;
+  background: #fff;
+  border: 1px solid var(--sh-line);
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+.sh-step-n {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #0f766e;
+  color: #fff;
+  font-weight: 800;
+}
+
+.sh-step-body {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.5;
+  font-size: 13.5px;
+}
+
+.sh-step-sub {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sh-step-sub li {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: 12px;
+}
+
+.sh-step-note {
+  margin-top: 6px;
+  color: var(--sh-muted);
+  font-size: 12.5px;
+}
+
+.sh-contact-body {
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+/* ---- Office 365 ---- */
+.sh-cred {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.sh-cred-ico {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.sh-cred-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.sh-cred-row {
+  margin-bottom: 10px;
+}
+
+.sh-cred-row small {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--sh-muted);
+}
+
+.sh-cred-row > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.sh-cred code {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  border: 1px solid var(--sh-line);
+  font-size: 14px;
+  word-break: break-all;
+}
+
+.sh-cred .sh-btn {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.sh-cred-note {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--sh-muted);
+}
+
+.sh-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.sh-action {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 16px;
+  text-align: left;
+  text-decoration: none !important;
+  background: #fff;
+  border: 1px solid var(--sh-line);
+  border-radius: 12px;
+  color: var(--sh-ink) !important;
+  font-family: var(--sh-font);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+  transition: transform 0.08s, box-shadow 0.15s, border-color 0.15s;
+}
+
+.sh-action:hover {
+  transform: translateY(-1px);
+  border-color: var(--sh-blue);
+  box-shadow: 0 8px 18px rgba(29, 78, 216, 0.15);
+}
+
+.sh-action b {
+  font-size: 14px;
+}
+
+.sh-action span {
+  font-size: 11.5px;
+  color: var(--sh-muted);
+  word-break: break-all;
+}
+
+.sh-action.is-primary {
+  background: linear-gradient(135deg, #1d4ed8, #0ea5e9);
+  border-color: transparent;
+  color: #fff !important;
+}
+
+.sh-action.is-primary span {
+  color: #e0f2fe;
+}
+
+.sh-action.is-accent {
+  border-color: #fbbf24;
+  background: #fffbeb;
+}
+
+/* ---- Menú desplegable (acordeón) ---- */
+body.siiau-menu-body a.siiau-acc-toggle[aria-expanded="true"]::after {
+  transform: rotate(135deg);
+  opacity: 0.9;
+}
+
+.siiau-acc {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.22s ease;
+}
+
+.siiau-acc.is-open {
+  grid-template-rows: 1fr;
+}
+
+.siiau-acc-inner {
+  min-height: 0;
+  overflow: hidden;
+  padding-left: 8px;
+  border-left: 2px solid var(--sh-line, #e2e8f0);
+  margin-left: 6px;
+}
+
+.siiau-acc.is-open .siiau-acc-inner {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.siiau-acc-inner .menuc {
+  margin: 2px 0;
+}
+
+.siiau-acc-sub {
+  margin: 2px 0;
+}
+
+.siiau-acc-vacio {
+  padding: 6px 4px;
+  font-size: 11.5px;
+  color: var(--sh-muted);
+}
+
+.siiau-acc-cargando {
+  display: flex;
+  gap: 5px;
+  padding: 8px 6px;
+}
+
+.siiau-acc-cargando i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sh-blue);
+  animation: siiau-acc-b 0.9s infinite ease-in-out;
+}
+
+.siiau-acc-cargando i:nth-child(2) { animation-delay: 0.15s; }
+.siiau-acc-cargando i:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes siiau-acc-b {
+  0%, 80%, 100% { transform: scale(0.5); opacity: 0.4; }
+  40% { transform: scale(1); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .siiau-acc { transition: none; }
+}
+
+/* El estilo clásico de h1/h3 no debe pisar los encabezados nuevos */
+#sh-page-ui .sh-page-head h1,
+html.siiau-legacy #sh-page-ui .sh-page-head h1 {
+  margin: 2px 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+  color: #ffffff !important;
+  font-size: 22px !important;
+  text-transform: none !important;
+}
+
+#sh-page-ui .sh-page-head h1::after,
+#sh-page-ui .sh-page-head h1::before {
+  display: none !important;
+}
+
+#sh-page-ui h3,
+html.siiau-legacy #sh-page-ui .sh-reg h3 {
+  border: 0 !important;
+  background: none !important;
+}
+
+html.siiau-legacy #sh-page-ui .sh-reg h3 {
+  color: #ffffff !important;
+}
+
+/* Encabezados de las páginas reconstruidas (Oferta) y lista de sugerencias sin recortes */
+#sh-page-ui .sh-header h1,
+html.siiau-legacy #sh-page-ui .sh-header h1 {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+  color: #ffffff !important;
+  font-size: 22px !important;
+}
+
+#sh-page-ui .sh-header h1::after,
+#sh-page-ui .sh-header h1::before {
+  display: none !important;
+}
+
+#sh-page-ui .sh-card:has(.of-suggest:not([hidden])) {
+  overflow: visible !important;
+  position: relative;
+  z-index: 30;
+}
+
+#sh-page-ui .sh-reg h3 {
+  font-size: 19px !important;
+}
+
+button.sh-action {
+  background: #ffffff !important;
+  color: var(--sh-ink) !important;
+  border: 1px solid var(--sh-line) !important;
+  text-align: left;
+}
+
+/* NSS y similares: nada se sale de la pantalla por textos largos (URL, correos) */
+#sh-page-ui .sh-steps {
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0 !important;
+}
+
+#sh-page-ui .sh-step-body,
+#sh-page-ui .sh-contact-body,
+#sh-page-ui .sh-cred code {
+  overflow-wrap: anywhere;
+}
+
+/* Páginas cuyo <body> trae width:100% propio: el relleno de la extensión no debe provocar scroll horizontal */
+html.siiau-legacy body {
+  box-sizing: border-box !important;
+}
+
+/* ---- Evita ver el diseño anterior mientras la extensión rediseña la página ---- */
+html.sh-ocultar body {
+  visibility: hidden !important;
+}
+
+/* ---- Menú: opción cargando (se resuelve la carrera antes de abrir la página) ---- */
+body.siiau-menu-body a.is-cargando {
+  opacity: 0.6;
+  pointer-events: none;
+  background-image: linear-gradient(90deg, rgba(29, 78, 216, 0.08), rgba(29, 78, 216, 0.22), rgba(29, 78, 216, 0.08));
+  background-size: 200% 100%;
+  animation: siiau-cargando 0.9s linear infinite;
+}
+
+@keyframes siiau-cargando {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+/* ---- Correo Google ---- */
+.sh-head-google {
+  background: linear-gradient(135deg, #1a73e8 0%, #34a853 100%);
+}
+
+.sh-head-google .sh-page-kicker,
+.sh-head-google .sh-page-status {
+  color: #e8f0fe;
+}
+
+.sh-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ---- Catálogo: al pasar el mouse, la fila se resalta en azul claro (antes quedaba blanca) ---- */
+html.siiau-legacy .sh-catalogo-tabla tr:hover > td {
+  background-color: #dbe7fb !important;
+  color: var(--sh-ink) !important;
+}
+
+html.siiau-legacy .sh-catalogo-tabla tr:hover > td .sh-tipo-badge,
+html.siiau-legacy .sh-catalogo-tabla tr:hover > td .sh-pill,
+html.siiau-legacy .sh-catalogo-tabla tr:hover > td .sh-req-chip {
+  background-color: #fff;
+}
+
+/* ---- NSS: se descartan los resaltados / colores que trae el texto original ---- */
+html.siiau-legacy body.sh-page-rebuilt {
+  background: var(--sh-bg) !important;
+}
+
+#sh-page-ui.sh-nss .sh-page-kicker,
+#sh-page-ui.sh-nss .sh-page-status,
+#sh-page-ui.sh-nss .sh-step-body,
+#sh-page-ui.sh-nss .sh-step-body *,
+#sh-page-ui.sh-nss .sh-contact-body,
+#sh-page-ui.sh-nss .sh-contact-body * {
+  background: transparent !important;
+  background-image: none !important;
+  text-shadow: none !important;
+}
+
+#sh-page-ui.sh-nss .sh-page-kicker,
+#sh-page-ui.sh-nss .sh-page-status {
+  color: #d1fae5 !important;
+}
+
+#sh-page-ui.sh-nss .sh-step-body,
+#sh-page-ui.sh-nss .sh-step-body *,
+#sh-page-ui.sh-nss .sh-contact-body,
+#sh-page-ui.sh-nss .sh-contact-body * {
+  color: var(--sh-ink) !important;
+}
+
+#sh-page-ui.sh-nss .sh-step-body .sh-step-note,
+#sh-page-ui.sh-nss .sh-step-body .sh-step-note * {
+  color: var(--sh-muted) !important;
+}
+
+#sh-page-ui.sh-nss .sh-step-body a,
+#sh-page-ui.sh-nss .sh-contact-body a {
+  color: var(--sh-blue) !important;
+  text-decoration: underline;
+}
+
+#sh-page-ui.sh-nss .sh-step-body .sh-step-sub li {
+  background: #ecfdf5 !important;
+}
+
+#sh-page-ui.sh-nss .sh-step-body .sh-step-sub li,
+#sh-page-ui.sh-nss .sh-step-body .sh-step-sub li * {
+  color: #065f46 !important;
+}
+
+/* ---- Botón "Cambio NIP": oculto por ahora (no funciona) ---- */
+.sh-oculto-nip {
+  display: none !important;
+}
+
+/* NSS: las tarjetas propias conservan su fondo aunque la página original defina colores para <div> */
+#sh-page-ui.sh-nss .sh-page-head {
+  background: linear-gradient(135deg, #065f46 0%, #0f766e 100%) !important;
+}
+
+#sh-page-ui.sh-nss .sh-steps > li,
+#sh-page-ui.sh-nss .sh-card {
+  background: #fff !important;
+}
+
+/* ---- Inicio · Información del portal: Módulos y Tips del mismo ancho (la regla genérica .sh-info-grid los encogía) ---- */
+.sh-info .sh-info-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+
+.sh-info .sh-info-grid > .sh-info-card {
+  display: block;
+  padding: 14px 16px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.sh-info .sh-info-grid > .sh-info-card-wide {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 640px) {
+  .sh-info .sh-info-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
